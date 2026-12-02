@@ -1876,18 +1876,18 @@
   "total_liabilities": 0
  },
  "balance": {
-  "cash_and_sti": 11529000000,
-  "debt_current": 13949000000,
-  "debt_noncurrent": 36462000000,
-  "end": "2026-07-31",
-  "equity": 98238000000,
+  "cash_and_sti": 13432000000,
+  "debt_current": 15498000000,
+  "debt_noncurrent": 41962000000,
+  "end": "2026-10-31",
+  "equity": 100223000000,
   "finance_leases": 6832000000,
-  "total_debt": 50411000000
+  "total_debt": 57460000000
  },
  "bank": false,
  "checks": {
-  "latest_quarter_end": "2026-07-31",
-  "quarter_age_days": 83,
+  "latest_quarter_end": "2026-10-31",
+  "quarter_age_days": 32,
   "reconciled_fy": 2026,
   "reconciles": "ok",
   "revenue": "ok",
@@ -1896,83 +1896,35 @@
  },
  "cik": 104169,
  "fiscal_year_end": "0131",
- "flags": [],
+ "flags": [
+  "stale_stock_comp"
+ ],
  "instances_merged": [],
  "latest_filing": {
-  "accn": "0000104169-26-000154",
-  "filed": "2026-08-28",
+  "accn": "0000104169-26-000174",
+  "filed": "2026-11-30",
   "form": "10-Q",
-  "report": "2026-07-31"
+  "report": "2026-10-31"
  },
  "market": {
   "ads_ratio": null,
-  "assets": 293914000000.0,
+  "assets": 311615000000.0,
   "classes": {
-   "common": 7933746241.0
+   "common": 7918469898.0
   },
-  "cover_accession": "0000104169-26-000154",
-  "cover_date": "2026-08-26",
+  "cover_accession": "0000104169-26-000174",
+  "cover_date": "2026-11-25",
   "float_date": "2025-07-31",
   "float_filed": "2026-03-13",
   "note": null,
   "public_float": 391703475732.0,
   "revenue": 713163000000.0,
-  "shares_cover": 7933746241.0,
-  "shares_total": 7933746241.0,
+  "shares_cover": 7918469898.0,
+  "shares_total": 7918469898.0,
   "size_gate": "float"
  },
  "name": "Walmart Inc.",
  "quarterly": [
-  {
-   "acquisitions": 0,
-   "buybacks": 111000000,
-   "capex": 5458000000,
-   "capex_filed": "2023-11-30",
-   "cash": 12154000000,
-   "current_assets": 88391000000,
-   "current_liabilities": 104230000000,
-   "d_and_a": 2986000000,
-   "debt_current": 12748000000,
-   "dividends_paid": 1534000000,
-   "eps_diluted": 0.06,
-   "filed": "2024-12-06",
-   "finance_lease_liabilities": 6358000000,
-   "form": "10-Q",
-   "goodwill": 28015000000,
-   "income_tax": 272000000,
-   "interest_expense": 572000000,
-   "inventory": 63951000000,
-   "lt_debt_current": 2806000000,
-   "lt_debt_noncurrent": 36342000000,
-   "net_income": 453000000,
-   "net_income_incl_nci": 643000000,
-   "net_income_parent": 453000000,
-   "net_interest_income": -537000000,
-   "operating_cash_flow": 813000000,
-   "operating_income": 6202000000,
-   "operating_leases": 12817000000,
-   "period_end": "2023-10-31",
-   "pretax_income": 915000000,
-   "receivables": 8625000000,
-   "retained_earnings": 85831000000,
-   "revenue": 159439000000,
-   "revenue_filed": "2023-11-30",
-   "sga_expense": 33419000000,
-   "shares_diluted": 8110000000,
-   "shares_diluted_adj": 8110000000,
-   "shares_diluted_filled": 8110000000,
-   "shares_diluted_filled_filed": "2024-12-06",
-   "shares_diluted_filled_source": "shares_diluted",
-   "short_term_borrowings": 9942000000,
-   "total_assets": 259174000000,
-   "total_debt": 49090000000,
-   "total_debt_basis": "components_exceed_tagged",
-   "total_debt_filed": "2023-11-30",
-   "total_debt_tagged": 39148000000,
-   "total_equity": 79456000000,
-   "total_equity_incl_nci": 85583000000,
-   "total_equity_parent": 79456000000
-  },
   {
    "acquisitions": 0,
    "buybacks": 1497000000,
@@ -2317,7 +2269,7 @@
    "debt_current": 11924000000,
    "dividends_paid": 1875000000,
    "eps_diluted": 0.77,
-   "filed": "2025-12-03",
+   "filed": "2026-11-30",
    "finance_lease_liabilities": 6758000000,
    "form": "10-Q",
    "goodwill": 28722000000,
@@ -2342,7 +2294,7 @@
    "shares_diluted": 8011000000,
    "shares_diluted_adj": 8011000000,
    "shares_diluted_filled": 8011000000,
-   "shares_diluted_filled_filed": "2025-12-03",
+   "shares_diluted_filled_filed": "2026-11-30",
    "shares_diluted_filled_source": "shares_diluted",
    "short_term_borrowings": 8401000000,
    "total_assets": 288655000000,
@@ -2500,6 +2452,54 @@
    "total_equity": 98238000000,
    "total_equity_incl_nci": 104506000000,
    "total_equity_parent": 98238000000
+  },
+  {
+   "buybacks": 2726000000,
+   "capex": 8440000000,
+   "capex_filed": "2026-11-30",
+   "cash": 13432000000,
+   "current_assets": 101442000000,
+   "current_liabilities": 124556000000,
+   "d_and_a": 4017000000,
+   "debt_current": 15498000000,
+   "dividends_paid": 1968000000,
+   "eps_diluted": 0.62,
+   "filed": "2026-11-30",
+   "finance_lease_liabilities": 6832000000,
+   "form": "10-Q",
+   "goodwill": 29027000000,
+   "income_tax": 1649000000,
+   "interest_expense": 648000000,
+   "inventory": 70630000000,
+   "lt_debt_current": 3221000000,
+   "lt_debt_noncurrent": 41962000000,
+   "net_income": 4945000000,
+   "net_income_incl_nci": 5095000000,
+   "net_income_parent": 4945000000,
+   "operating_cash_flow": 9726000000,
+   "operating_income": 7770000000,
+   "operating_leases": 15126000000,
+   "period_end": "2026-10-31",
+   "pretax_income": 6744000000,
+   "receivables": 12769000000,
+   "retained_earnings": 105860000000,
+   "revenue": 186757000000,
+   "revenue_filed": "2026-11-30",
+   "sga_expense": 40062000000,
+   "shares_diluted": 7952000000,
+   "shares_diluted_adj": 7952000000,
+   "shares_diluted_filled": 7952000000,
+   "shares_diluted_filled_filed": "2026-11-30",
+   "shares_diluted_filled_source": "shares_diluted",
+   "short_term_borrowings": 12277000000,
+   "total_assets": 311615000000,
+   "total_debt": 57460000000,
+   "total_debt_basis": "components_exceed_tagged",
+   "total_debt_filed": "2026-11-30",
+   "total_debt_tagged": 45183000000,
+   "total_equity": 100223000000,
+   "total_equity_incl_nci": 106468000000,
+   "total_equity_parent": 100223000000
   }
  ],
  "sec_name": "Walmart Inc.",
@@ -2588,59 +2588,60 @@
  ],
  "ttm": {
   "capex": {
-   "end": "2026-07-31",
-   "filed": "2026-08-28",
+   "end": "2026-10-31",
+   "filed": "2026-11-30",
    "method": "four_quarters",
    "tags": [
     "PaymentsToAcquirePropertyPlantAndEquipment"
    ],
-   "val": 29414000000
+   "val": 30636000000
   },
   "fcf": {
-   "end": "2026-07-31",
+   "end": "2026-10-31",
    "method": "four_quarters",
-   "val": 13509000000
+   "val": 12913000000
   },
   "net_income": {
-   "end": "2026-07-31",
-   "filed": "2026-08-28",
+   "end": "2026-10-31",
+   "filed": "2026-11-30",
    "method": "four_quarters",
    "tags": [
     "NetIncomeLoss"
    ],
-   "val": 22076000000
+   "val": 20878000000
   },
   "operating_cash_flow": {
-   "end": "2026-07-31",
-   "filed": "2026-08-28",
+   "end": "2026-10-31",
+   "filed": "2026-11-30",
    "method": "four_quarters",
    "tags": [
     "NetCashProvidedByUsedInOperatingActivities"
    ],
-   "val": 42923000000
+   "val": 43549000000
   },
   "revenue": {
-   "end": "2026-07-31",
-   "filed": "2026-08-28",
+   "end": "2026-10-31",
+   "filed": "2026-11-30",
    "method": "four_quarters",
    "tags": [
     "RevenueFromContractWithCustomerExcludingAssessedTax"
    ],
-   "val": 728466000000
+   "val": 737454000000
   },
   "shares_diluted": {
-   "end": "2026-07-31",
-   "filed": "2026-08-28",
+   "end": "2026-10-31",
+   "filed": "2026-11-30",
    "method": "latest_quarter",
    "tags": [
     "WeightedAverageNumberOfDilutedSharesOutstanding"
    ],
-   "val": 7978000000
+   "val": 7952000000
   },
   "stock_comp": {
    "end": "2026-01-31",
    "filed": "2026-03-13",
    "method": "fiscal_year",
+   "stale": true,
    "tags": [
     "AllocatedShareBasedCompensationExpense"
    ],
@@ -4474,27 +4475,6 @@
   },
   {
    "field": "revenue",
-   "old": 160804000000,
-   "period": "2023-10-31",
-   "rows": "quarterly",
-   "v2": 159439000000
-  },
-  {
-   "field": "total_debt",
-   "old": 46284000000,
-   "period": "2023-10-31",
-   "rows": "quarterly",
-   "v2": 49090000000
-  },
-  {
-   "field": "debt_current",
-   "old": 2806000000,
-   "period": "2023-10-31",
-   "rows": "quarterly",
-   "v2": 12748000000
-  },
-  {
-   "field": "revenue",
    "old": 173388000000,
    "period": "2024-01-31",
    "rows": "quarterly",
@@ -4723,6 +4703,27 @@
    "period": "2026-07-31",
    "rows": "quarterly",
    "v2": 13949000000
+  },
+  {
+   "field": "revenue",
+   "old": 188835000000,
+   "period": "2026-10-31",
+   "rows": "quarterly",
+   "v2": 186757000000
+  },
+  {
+   "field": "total_debt",
+   "old": 54239000000,
+   "period": "2026-10-31",
+   "rows": "quarterly",
+   "v2": 57460000000
+  },
+  {
+   "field": "debt_current",
+   "old": 3221000000,
+   "period": "2026-10-31",
+   "rows": "quarterly",
+   "v2": 15498000000
   }
  ],
  "v2_notes": [],
@@ -10108,6 +10109,82 @@
    },
    "start": "2026-05-01",
    "total_debt": 50411000000
+  },
+  {
+   "capex": 8440000000,
+   "cash": 13432000000,
+   "cash_and_sti": 13432000000,
+   "debt_current": 15498000000,
+   "debt_noncurrent": 41962000000,
+   "end": "2026-10-31",
+   "equity": 100223000000,
+   "fcf": 1286000000,
+   "finance_leases": 6832000000,
+   "net_income": 4945000000,
+   "operating_cash_flow": 9726000000,
+   "revenue": 186757000000,
+   "shares_diluted": 7952000000,
+   "src": {
+    "capex": {
+     "accn": "0000104169-26-000174",
+     "derived": true,
+     "filed": "2026-11-30",
+     "form": "10-Q",
+     "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
+    },
+    "cash": {
+     "accn": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "form": "10-Q",
+     "tag": "CashAndCashEquivalentsAtCarryingValue"
+    },
+    "equity": {
+     "accn": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "form": "10-Q",
+     "tag": "StockholdersEquity"
+    },
+    "net_income": {
+     "accn": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "form": "10-Q",
+     "tag": "NetIncomeLoss"
+    },
+    "operating_cash_flow": {
+     "accn": "0000104169-26-000174",
+     "derived": true,
+     "filed": "2026-11-30",
+     "form": "10-Q",
+     "tag": "NetCashProvidedByUsedInOperatingActivities"
+    },
+    "revenue": {
+     "accn": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "form": "10-Q",
+     "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    "shares_diluted": {
+     "accn": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "form": "10-Q",
+     "tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+    },
+    "total_debt": {
+     "filed": "2026-11-30",
+     "tags": [
+      "LongTermDebtNoncurrent",
+      "LongTermDebtCurrent",
+      "ShortTermBorrowings"
+     ],
+     "values": {
+      "LongTermDebtCurrent": 3221000000,
+      "LongTermDebtNoncurrent": 41962000000,
+      "ShortTermBorrowings": 12277000000
+     }
+    }
+   },
+   "start": "2026-08-01",
+   "total_debt": 57460000000
   }
  ],
  "v2_tags_used": {
