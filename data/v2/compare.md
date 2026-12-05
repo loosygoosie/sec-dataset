@@ -1,8 +1,8 @@
-# v2 vs data/companies (2026-12-04)
+# v2 vs data/companies (2026-12-05)
 
 For every universe company, the fields where pipeline v2 and the old build differ by more than 5% (or one side is missing): revenue and capex of the latest fiscal year both have, total debt at the latest balance date both have, and shares (old: latest quarterly shares_outstanding; v2: the latest cover's classes added up, before class weights and ADS ratios). The parallel week is judged on this file: each row is either a v2 fix (say which in the review) or a v2 bug.
 
-- companies: 2504; with a difference: 1321
+- companies: 2503; with a difference: 1321
 - by field: capex 104, file 310, revenue 184, shares 660, total_debt 278
 
 | ticker | field | period | old | v2 | diff % |
@@ -231,7 +231,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | RF | shares | 2026-11-06 | 0.90B | 0.85B | -5.6 |
 | NVR | shares | 2026-10-31 | 2.8M | 2.6M | -5.5 |
 | DVN | shares | 2026-10-23 | 0.62B | 1.14B | 83.5 |
-| CHSCP | shares | 2026-11-04 | - | 0 | - |
+| CHSCL | shares | 2026-11-04 | - | 0 | - |
 | DRI | total_debt | 2026-08-30 | 1.64B | 2.62B | 59.9 |
 | DGX | shares | 2026-10-15 | - | 0.11B | - |
 | TPL | capex | 2025-12-31 | 36.0M | - | - |
@@ -516,7 +516,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | SHAK | shares | 2026-10-28 | - | 42.8M | - |
 | BCPC | total_debt | 2019-12-31 | 2.5M | 10.3M | 316.2 |
 | STEP | shares | 2026-11-03 | - | 0.12B | - |
-| S | shares | 2026-08-21 | - | 0.35B | - |
+| S | shares | 2026-11-27 | - | 0.35B | - |
 | ADC | capex | 2025-12-31 | 1.45B | 0.84B | -42.3 |
 | ADC | total_debt | 2026-09-30 | 3.75B | 3.02B | -19.5 |
 | GBCI | revenue | 2025-12-31 | 1.30B | 1.03B | -20.5 |
@@ -570,7 +570,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | ABCB | shares | 2026-11-02 | - | 67.0M | - |
 | VIAV | total_debt | 2026-10-03 | 0.40B | 0.64B | 61.7 |
 | OGS | revenue | 2025-12-31 | - | 2.43B | - |
-| ANF | shares | 2026-08-28 | - | 42.4M | - |
+| ANF | shares | 2026-11-27 | - | 41.7M | - |
 | EE | shares | 2026-10-30 | - | 0.11B | - |
 | FIGR | total_debt | 2026-09-30 | 1.74B | 1.00B | -42.7 |
 | FIGR | shares | 2026-11-06 | - | 0.23B | - |
@@ -636,11 +636,11 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | WK | shares | 2026-10-29 | - | 54.5M | - |
 | SYM | capex | 2026-09-26 | - | 84.2M | - |
 | DDS | total_debt | 2026-08-01 | 0 | 0.15B | - |
-| DDS | shares | 2026-08-29 | - | 15.6M | - |
+| DDS | shares | 2026-11-28 | - | 15.6M | - |
 | GLIBA | shares | 2026-10-31 | - | 39.9M | - |
 | AX | revenue | 2026-06-30 | 1.96B | 1.48B | -24.3 |
 | AX | total_debt | 2026-06-30 | 0.58B | 0.34B | -40.5 |
-| PVH | shares | 2026-08-26 | - | 46.1M | - |
+| PVH | shares | 2026-11-30 | - | 43.7M | - |
 | RYN | capex | 2025-12-31 | 22.4M | 50.0M | 123.0 |
 | CNK | shares | 2026-10-23 | - | 0.12B | - |
 | MDU | shares | 2026-10-29 | - | 0.21B | - |
