@@ -284,14 +284,14 @@
   "total_liabilities": 2
  },
  "balance": {
-  "cash_and_sti": 207000000,
-  "end": "2026-07-31",
-  "equity": 3620000000
+  "cash_and_sti": 256000000,
+  "end": "2026-10-30",
+  "equity": 3661000000
  },
  "bank": false,
  "checks": {
   "latest_quarter_end": "2026-07-31",
-  "quarter_age_days": 99,
+  "quarter_age_days": 130,
   "reconciled_fy": 2026,
   "reconciles": "ok",
   "revenue": "ok",
@@ -303,28 +303,30 @@
  "flags": [
   "no_debt_tagged"
  ],
- "instances_merged": [],
+ "instances_merged": [
+  "0001628280-26-077730"
+ ],
  "latest_filing": {
-  "accn": "0001628280-26-060926",
-  "filed": "2026-09-08",
+  "accn": "0001628280-26-077730",
+  "filed": "2026-12-07",
   "form": "10-Q",
-  "report": "2026-07-31"
+  "report": "2026-10-30"
  },
  "market": {
   "ads_ratio": null,
   "assets": 4718000000.0,
   "classes": {
-   "common": 281349931.0
+   "common": 281488914.0
   },
-  "cover_accession": "0001628280-26-060926",
-  "cover_date": "2026-09-03",
+  "cover_accession": "0001628280-26-077730",
+  "cover_date": "2026-12-03",
   "float_date": "2026-04-24",
   "float_filed": "2026-06-29",
   "note": null,
   "public_float": 0.0,
   "revenue": 3102000000.0,
-  "shares_cover": 281349931.0,
-  "shares_total": 281349931.0,
+  "shares_cover": 281488914.0,
+  "shares_total": 281488914.0,
   "size_gate": "revenue"
  },
  "name": "MiniMed Group, Inc.",
@@ -455,15 +457,25 @@
    "total_equity_parent": 3537000000
   },
   {
+   "capex": 61000000,
+   "capex_filed": "2026-12-07",
    "filed": "2026-04-17",
    "form": "10-Q",
    "net_income": -5000000,
    "net_income_incl_nci": -5000000,
+   "operating_cash_flow": 48000000,
+   "operating_cash_flow_filed": "2026-12-07",
    "period_end": "2025-10-24",
+   "revenue": 752000000,
+   "revenue_filed": "2026-12-07",
+   "stock_comp": 17000000,
+   "stock_comp_filed": "2026-12-07",
    "total_equity": 3560000000,
    "total_equity_parent": 3560000000
   },
   {
+   "capex": 53000000,
+   "capex_filed": "2026-12-07",
    "cash": 10000000,
    "current_assets": 1108000000,
    "current_liabilities": 696000000,
@@ -479,6 +491,8 @@
    "net_income": -119000000,
    "net_income_incl_nci": -111000000,
    "net_income_parent": -119000000,
+   "operating_cash_flow": 66000000,
+   "operating_cash_flow_filed": "2026-12-07",
    "operating_income": -100000000,
    "operating_leases": 50000000,
    "period_end": "2026-01-23",
@@ -654,64 +668,63 @@
  ],
  "ttm": {
   "capex": {
-   "end": "2026-04-24",
-   "filed": "2026-06-29",
-   "method": "fiscal_year_stale",
+   "end": "2026-10-30",
+   "filed": "2026-12-07",
+   "method": "four_quarters",
    "tags": [
     "PaymentsToAcquirePropertyPlantAndEquipment"
    ],
-   "val": 223000000
+   "val": 211000000
   },
   "fcf": {
-   "end": "2026-04-24",
-   "method": "fiscal_year_stale",
-   "val": -420000000
+   "end": "2026-10-30",
+   "method": "four_quarters",
+   "val": -248000000
   },
   "net_income": {
-   "end": "2026-07-31",
-   "filed": "2026-09-08",
+   "end": "2026-10-30",
+   "filed": "2026-12-07",
    "method": "four_quarters",
    "tags": [
-    "NetIncomeLoss",
-    "ProfitLoss"
+    "NetIncomeLoss"
    ],
-   "val": -309000000
+   "val": -282000000
   },
   "operating_cash_flow": {
-   "end": "2026-04-24",
-   "filed": "2026-06-29",
-   "method": "fiscal_year_stale",
+   "end": "2026-10-30",
+   "filed": "2026-12-07",
+   "method": "four_quarters",
    "tags": [
     "NetCashProvidedByUsedInOperatingActivities"
    ],
-   "val": -197000000
+   "val": -37000000
   },
   "revenue": {
-   "end": "2026-04-24",
-   "filed": "2026-06-29",
-   "method": "fiscal_year_stale",
+   "end": "2026-10-30",
+   "filed": "2026-12-07",
+   "method": "four_quarters",
    "tags": [
     "RevenueFromContractWithCustomerExcludingAssessedTax"
    ],
-   "val": 3102000000
+   "val": 3292000000
   },
   "shares_diluted": {
-   "end": "2026-07-31",
-   "filed": "2026-09-08",
+   "end": "2026-10-30",
+   "filed": "2026-12-07",
    "method": "latest_quarter",
    "tags": [
     "WeightedAverageNumberOfDilutedSharesOutstanding"
    ],
-   "val": 281000000
+   "val": 284800000
   },
   "stock_comp": {
-   "end": "2026-04-24",
-   "filed": "2026-06-29",
-   "method": "fiscal_year_stale",
+   "end": "2026-10-30",
+   "filed": "2026-12-07",
+   "method": "four_quarters",
    "tags": [
     "ShareBasedCompensation"
    ],
-   "val": 46000000
+   "val": 42000000
   }
  },
  "v2_annual": [
@@ -936,6 +949,48 @@
    "period": "2025-04-25",
    "rows": "quarterly",
    "v2": 9000000
+  },
+  {
+   "field": "revenue",
+   "old": null,
+   "period": "2025-10-24",
+   "rows": "quarterly",
+   "v2": 752000000
+  },
+  {
+   "field": "capex",
+   "old": null,
+   "period": "2025-10-24",
+   "rows": "quarterly",
+   "v2": 61000000
+  },
+  {
+   "field": "operating_cash_flow",
+   "old": null,
+   "period": "2025-10-24",
+   "rows": "quarterly",
+   "v2": 48000000
+  },
+  {
+   "field": "stock_comp",
+   "old": null,
+   "period": "2025-10-24",
+   "rows": "quarterly",
+   "v2": 17000000
+  },
+  {
+   "field": "capex",
+   "old": null,
+   "period": "2026-01-23",
+   "rows": "quarterly",
+   "v2": 53000000
+  },
+  {
+   "field": "operating_cash_flow",
+   "old": null,
+   "period": "2026-01-23",
+   "rows": "quarterly",
+   "v2": 66000000
   },
   {
    "field": "revenue",
@@ -1184,10 +1239,30 @@
    "stock_comp": 9000000
   },
   {
+   "capex": 61000000,
+   "cash": 8000000,
+   "cash_and_sti": 8000000,
    "end": "2025-10-24",
    "equity": 3560000000,
-   "net_income": -5000000,
+   "fcf": -13000000,
+   "net_income": -10000000,
+   "operating_cash_flow": 48000000,
+   "revenue": 752000000,
+   "shares_diluted": 252800000,
    "src": {
+    "capex": {
+     "accn": "0001628280-26-077730",
+     "derived": true,
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
+    },
+    "cash": {
+     "accn": "0001628280-26-077730",
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+    },
     "equity": {
      "accn": "0001628280-26-025777",
      "filed": "2026-04-17",
@@ -1195,23 +1270,60 @@
      "tag": "StockholdersEquity"
     },
     "net_income": {
-     "accn": "0001628280-26-025777",
-     "filed": "2026-04-17",
+     "accn": "0001628280-26-077730",
+     "filed": "2026-12-07",
      "form": "10-Q",
-     "tag": "ProfitLoss"
+     "tag": "NetIncomeLoss"
+    },
+    "operating_cash_flow": {
+     "accn": "0001628280-26-077730",
+     "derived": true,
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "NetCashProvidedByUsedInOperatingActivities"
+    },
+    "revenue": {
+     "accn": "0001628280-26-077730",
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    "shares_diluted": {
+     "accn": "0001628280-26-077730",
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+    },
+    "stock_comp": {
+     "accn": "0001628280-26-077730",
+     "derived": true,
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "ShareBasedCompensation"
     }
    },
-   "start": "2025-07-26"
+   "start": "2025-07-26",
+   "stock_comp": 17000000
   },
   {
+   "capex": 53000000,
    "cash": 10000000,
    "cash_and_sti": 10000000,
    "end": "2026-01-23",
    "equity": 3462000000,
+   "fcf": 13000000,
    "net_income": -119000000,
+   "operating_cash_flow": 66000000,
    "revenue": 790000000,
    "shares_diluted": 252813348,
    "src": {
+    "capex": {
+     "accn": "0001628280-26-025777",
+     "derived": true,
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
+    },
     "cash": {
      "accn": "0001628280-26-025777",
      "filed": "2026-04-17",
@@ -1230,6 +1342,13 @@
      "form": "10-Q",
      "tag": "NetIncomeLoss"
     },
+    "operating_cash_flow": {
+     "accn": "0001628280-26-025777",
+     "derived": true,
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "NetCashProvidedByUsedInOperatingActivities"
+    },
     "revenue": {
      "accn": "0001628280-26-025777",
      "filed": "2026-04-17",
@@ -1244,13 +1363,14 @@
     },
     "stock_comp": {
      "accn": "0001628280-26-025777",
-     "filed": "2026-04-17",
+     "derived": true,
+     "filed": "2026-12-07",
      "form": "10-Q",
-     "tag": "AllocatedShareBasedCompensationExpense"
+     "tag": "ShareBasedCompensation"
     }
    },
    "start": "2025-10-25",
-   "stock_comp": 11000000
+   "stock_comp": 12000000
   },
   {
    "capex": 56000000,
@@ -1377,6 +1497,73 @@
    },
    "start": "2026-04-25",
    "stock_comp": 10000000
+  },
+  {
+   "capex": 61000000,
+   "cash": 256000000,
+   "cash_and_sti": 256000000,
+   "end": "2026-10-30",
+   "equity": 3661000000,
+   "fcf": 55000000,
+   "net_income": 22000000,
+   "operating_cash_flow": 116000000,
+   "revenue": 822000000,
+   "shares_diluted": 284800000,
+   "src": {
+    "capex": {
+     "accn": "0001628280-26-077730",
+     "derived": true,
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
+    },
+    "cash": {
+     "accn": "0001628280-26-077730",
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "CashAndCashEquivalentsAtCarryingValue"
+    },
+    "equity": {
+     "accn": "0001628280-26-077730",
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "StockholdersEquity"
+    },
+    "net_income": {
+     "accn": "0001628280-26-077730",
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "NetIncomeLoss"
+    },
+    "operating_cash_flow": {
+     "accn": "0001628280-26-077730",
+     "derived": true,
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "NetCashProvidedByUsedInOperatingActivities"
+    },
+    "revenue": {
+     "accn": "0001628280-26-077730",
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    "shares_diluted": {
+     "accn": "0001628280-26-077730",
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+    },
+    "stock_comp": {
+     "accn": "0001628280-26-077730",
+     "derived": true,
+     "filed": "2026-12-07",
+     "form": "10-Q",
+     "tag": "ShareBasedCompensation"
+    }
+   },
+   "start": "2026-08-01",
+   "stock_comp": 12000000
   }
  ],
  "v2_tags_used": {
