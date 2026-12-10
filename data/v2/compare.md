@@ -1,4 +1,4 @@
-# v2 vs data/companies (2026-12-08)
+# v2 vs data/companies (2026-12-10)
 
 For every universe company, the fields where pipeline v2 and the old build differ by more than 5% (or one side is missing): revenue and capex of the latest fiscal year both have, total debt at the latest balance date both have, and shares (old: latest quarterly shares_outstanding; v2: the latest cover's classes added up, before class weights and ADS ratios). The parallel week is judged on this file: each row is either a v2 fix (say which in the review) or a v2 bug.
 
@@ -310,7 +310,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | JKHY | shares | 2026-10-23 | - | 69.6M | - |
 | MDLN | shares | 2026-11-02 | - | 1.32B | - |
 | APG | shares | 2026-10-22 | - | 0.43B | - |
-| IOT | shares | 2026-09-01 | - | 0.59B | - |
+| IOT | shares | 2026-12-01 | - | 0.59B | - |
 | VSNT | shares | 2026-10-20 | - | 0.14B | - |
 | OWL | shares | 2026-10-23 | - | 1.57B | - |
 | THC | shares | 2026-10-23 | - | 79.6M | - |
@@ -321,7 +321,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | CPT | capex | 2025-12-31 | 0.44B | 2.4M | -99.4 |
 | CPT | total_debt | 2026-09-30 | 4.23B | 4.83B | 14.2 |
 | RL | shares | 2026-10-30 | - | 59.1M | - |
-| CNM | shares | 2026-09-04 | - | 0.19B | - |
+| CNM | shares | 2026-12-04 | - | 0.19B | - |
 | CBRS | file | - | - | - | - |
 | MAA | total_debt | 2026-09-30 | 5.84B | 6.20B | 6.2 |
 | IREN | shares | 2026-10-30 | - | 0.42B | - |
@@ -375,7 +375,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | MOG-A | shares | 2026-11-11 | - | 31.5M | - |
 | SCCO | shares | 2026-10-29 | - | 0.84B | - |
 | NYT | shares | 2026-10-30 | - | 0.16B | - |
-| GME | shares | 2026-09-03 | 0.45B | 0.50B | 12.3 |
+| GME | shares | 2026-12-03 | 0.45B | 0.50B | 12.4 |
 | WCC | shares | 2026-10-28 | - | 48.7M | - |
 | AYI | shares | 2026-10-20 | - | 29.7M | - |
 | NFG | total_debt | 2026-09-30 | 3.60B | 3.95B | 9.7 |
@@ -389,7 +389,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | BROS | shares | 2026-11-01 | 0.15B | 0.17B | 13.3 |
 | JMKE | file | - | - | - | - |
 | PNFP | revenue | 2025-12-31 | 2.80B | 2.05B | -26.5 |
-| OLLI | shares | 2026-08-26 | - | 59.4M | - |
+| OLLI | shares | 2026-12-01 | - | 58.6M | - |
 | WAL | revenue | 2025-12-31 | 4.69B | 3.54B | -24.5 |
 | WAL | total_debt | 2026-09-30 | 4.24B | 5.61B | 32.3 |
 | WAL | shares | 2026-10-26 | - | 0.11B | - |
@@ -473,7 +473,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | INIO | file | - | - | - | - |
 | WH | shares | 2026-10-15 | 0.10B | 72.9M | -28.6 |
 | THG | shares | 2026-10-27 | - | 34.4M | - |
-| TTAN | shares | 2026-08-31 | 35.4M | 96.5M | 172.5 |
+| TTAN | shares | 2026-11-30 | 35.4M | 97.3M | 174.9 |
 | CSQR | file | - | - | - | - |
 | RGEN | shares | 2026-10-23 | 56.7M | 63.9M | 12.8 |
 | AHR | revenue | 2025-12-31 | 2.26B | 2.09B | -7.3 |
@@ -484,7 +484,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | TRNO | capex | 2025-12-31 | 70.0M | 63.4M | -9.4 |
 | TRNO | total_debt | 2026-09-30 | 0.90B | 1.36B | 51.7 |
 | H | shares | 2026-10-23 | - | 93.4M | - |
-| THO | shares | 2026-09-16 | - | 51.6M | - |
+| THO | shares | 2026-11-30 | - | 51.8M | - |
 | MDGL | total_debt | 2026-09-30 | 0.47B | 0.34B | -27.2 |
 | LFUS | shares | 2026-10-23 | - | 25.4M | - |
 | CHRD | capex | 2025-12-31 | - | 1.35B | - |
@@ -541,7 +541,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | HWC | total_debt | 2026-09-30 | 1.30B | 1.52B | 16.3 |
 | MSGK | shares | 2026-10-30 | - | 24.1M | - |
 | RDN | total_debt | 2026-09-30 | 0.62B | 1.17B | 88.3 |
-| PATH | shares | 2026-09-03 | - | 0.52B | - |
+| PATH | shares | 2026-12-04 | - | 0.52B | - |
 | BILL | shares | 2026-10-29 | 92.1M | 85.9M | -6.7 |
 | MIR | shares | 2026-10-22 | 18.8M | 0.25B | 1209.3 |
 | KVYO | shares | 2026-10-31 | - | 0.28B | - |
@@ -618,7 +618,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | AOS | shares | 2026-10-27 | - | 0.13B | - |
 | KAI | shares | 2026-10-30 | - | 11.8M | - |
 | FRVO | file | - | - | - | - |
-| BRC | shares | 2026-08-31 | - | 46.9M | - |
+| BRC | shares | 2026-12-04 | - | 46.8M | - |
 | BWIN | total_debt | 2026-09-30 | 0.27B | 20.1M | -92.6 |
 | BWIN | shares | 2026-10-30 | - | 0.14B | - |
 | COLB | revenue | 2025-12-31 | 2.92B | 2.30B | -21.1 |
@@ -711,7 +711,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | PPLI | shares | 2026-10-30 | - | 75.0M | - |
 | ALIT | shares | 2026-10-29 | - | 27.0M | - |
 | NOG | capex | 2025-12-31 | 0.8M | 1.25B | 164814.8 |
-| BRZE | shares | 2026-09-01 | - | 0.11B | - |
+| BRZE | shares | 2026-12-01 | - | 0.11B | - |
 | FPS | shares | 2026-11-05 | - | 0.30B | - |
 | GSHD | shares | 2026-07-20 | - | 35.5M | - |
 | INDB | revenue | 2025-12-31 | 1.02B | 0.86B | -16.1 |
@@ -812,7 +812,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | KNTK | shares | 2026-10-30 | - | 0.16B | - |
 | OFG | revenue | 2025-12-31 | 0.78B | 0.73B | -6.3 |
 | OFG | total_debt | 2012-12-31 | 2.49B | 0 | -100.0 |
-| UROY | total_debt | 2026-07-31 | 0.63B | 0.59B | -5.2 |
+| UROY | total_debt | 2026-10-31 | 0.62B | 0.58B | -6.8 |
 | AGM | revenue | 2025-12-31 | 1.61B | 0.41B | -74.7 |
 | AGM | shares | 2026-11-02 | - | 10.9M | - |
 | BANC | revenue | 2025-12-31 | 1.82B | 1.12B | -38.4 |
@@ -1221,7 +1221,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | KRSP | file | - | - | - | - |
 | IACO | file | - | - | - | - |
 | AEXA | file | - | - | - | - |
-| SHOE | shares | 2026-09-04 | - | 27.2M | - |
+| SHOE | shares | 2026-11-30 | - | 26.4M | - |
 | APXT | file | - | - | - | - |
 | CRAN | file | - | - | - | - |
 | NWAX | file | - | - | - | - |
@@ -1456,10 +1456,10 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | APUR | file | - | - | - | - |
 | FLWS | shares | 2026-10-30 | - | 64.2M | - |
 | SCPQ | file | - | - | - | - |
+| VECA | file | - | - | - | - |
 | FTHA | file | - | - | - | - |
 | BHAV | file | - | - | - | - |
 | RFAM | file | - | - | - | - |
-| VECA | file | - | - | - | - |
 | TLAC | file | - | - | - | - |
 | MYX | file | - | - | - | - |
 | EWAV | file | - | - | - | - |
@@ -1475,7 +1475,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | NXB | total_debt | 2026-09-30 | 4.9M | 44.9M | 820.8 |
 | AMRO | file | - | - | - | - |
 | VOGX | file | - | - | - | - |
-| DBI | shares | 2026-09-03 | - | 51.1M | - |
+| DBI | shares | 2026-12-01 | - | 51.2M | - |
 | BRKH | file | - | - | - | - |
 | CHPG | shares | 2026-11-13 | - | 10.0M | - |
 | RACC | file | - | - | - | - |

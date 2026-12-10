@@ -1512,18 +1512,18 @@
   "total_liabilities": 0
  },
  "balance": {
-  "cash_and_sti": 481988000,
-  "debt_current": 63653000,
-  "debt_noncurrent": 865145000,
-  "end": "2026-07-31",
-  "equity": 4261458000,
-  "finance_leases": 898000,
-  "total_debt": 928798000
+  "cash_and_sti": 408120000,
+  "debt_current": 55431000,
+  "debt_noncurrent": 856178000,
+  "end": "2026-10-31",
+  "equity": 4189235000,
+  "finance_leases": 637000,
+  "total_debt": 911609000
  },
  "bank": false,
  "checks": {
   "latest_quarter_end": "2026-07-31",
-  "quarter_age_days": 96,
+  "quarter_age_days": 132,
   "reconciled_fy": 2026,
   "reconciles": "ok",
   "revenue": "ok",
@@ -1533,28 +1533,30 @@
  "cik": 730263,
  "fiscal_year_end": "0731",
  "flags": [],
- "instances_merged": [],
+ "instances_merged": [
+  "0000730263-26-000037"
+ ],
  "latest_filing": {
-  "accn": "0000730263-26-000027",
-  "filed": "2026-09-22",
-  "form": "10-K",
-  "report": "2026-07-31"
+  "accn": "0000730263-26-000037",
+  "filed": "2026-12-08",
+  "form": "10-Q",
+  "report": "2026-10-31"
  },
  "market": {
   "ads_ratio": null,
   "assets": 6956155000.0,
   "classes": {
-   "common": 51614361.0
+   "common": 51778435.0
   },
-  "cover_accession": "0000730263-26-000027",
-  "cover_date": "2026-09-16",
+  "cover_accession": "0000730263-26-000037",
+  "cover_date": "2026-11-30",
   "float_date": "2026-01-31",
   "float_filed": "2026-09-22",
   "note": null,
   "public_float": 5612000000.0,
   "revenue": 9608145000.0,
-  "shares_cover": 51614361.0,
-  "shares_total": 51614361.0,
+  "shares_cover": 51778435.0,
+  "shares_total": 51778435.0,
   "size_gate": "float"
  },
  "name": "THOR INDUSTRIES INC",
@@ -2234,63 +2236,63 @@
  ],
  "ttm": {
   "capex": {
-   "end": "2026-07-31",
-   "filed": "2026-09-22",
-   "method": "fiscal_year",
+   "end": "2026-10-31",
+   "filed": "2026-12-08",
+   "method": "four_quarters",
    "tags": [
     "PaymentsToAcquireOtherPropertyPlantAndEquipment"
    ],
-   "val": 152387000
+   "val": 163298000
   },
   "fcf": {
-   "end": "2026-07-31",
-   "method": "fiscal_year",
-   "val": 168836000
+   "end": "2026-10-31",
+   "method": "four_quarters",
+   "val": 168971000
   },
   "net_income": {
-   "end": "2026-07-31",
-   "filed": "2026-09-22",
-   "method": "fiscal_year",
+   "end": "2026-10-31",
+   "filed": "2026-12-08",
+   "method": "four_quarters",
    "tags": [
     "NetIncomeLoss"
    ],
-   "val": 177539000
+   "val": 157310000
   },
   "operating_cash_flow": {
-   "end": "2026-07-31",
-   "filed": "2026-09-22",
-   "method": "fiscal_year",
+   "end": "2026-10-31",
+   "filed": "2026-12-08",
+   "method": "four_quarters",
    "tags": [
     "NetCashProvidedByUsedInOperatingActivities"
    ],
-   "val": 321223000
+   "val": 332269000
   },
   "revenue": {
-   "end": "2026-07-31",
-   "filed": "2026-09-22",
-   "method": "fiscal_year",
+   "end": "2026-10-31",
+   "filed": "2026-12-08",
+   "method": "four_quarters",
    "tags": [
     "RevenueFromContractWithCustomerExcludingAssessedTax"
    ],
-   "val": 9608145000
+   "val": 9344927000
   },
   "shares_diluted": {
-   "end": "2026-07-31",
-   "filed": "2026-09-22",
-   "method": "fiscal_year",
+   "end": "2026-10-31",
+   "filed": "2026-12-08",
+   "method": "latest_quarter",
    "tags": [
     "WeightedAverageNumberOfDilutedSharesOutstanding"
    ],
-   "val": 52562672
+   "val": 51829968
   },
   "stock_comp": {
-   "end": "2026-07-31",
-   "filed": "2026-09-22",
-   "method": "fiscal_year",
+   "end": "2026-10-31",
+   "filed": "2026-12-08",
+   "method": "four_quarters",
    "tags": [
     "ShareBasedCompensation"
    ],
-   "val": 26578000
+   "val": 24172000
   }
  },
  "v2_annual": [
@@ -8895,6 +8897,87 @@
    "start": "2026-05-01",
    "stock_comp": 979000,
    "total_debt": 928798000
+  },
+  {
+   "capex": 42492000,
+   "cash": 408120000,
+   "cash_and_sti": 408120000,
+   "debt_current": 55431000,
+   "debt_noncurrent": 856178000,
+   "end": "2026-10-31",
+   "equity": 4189235000,
+   "fcf": -76313000,
+   "finance_leases": 637000,
+   "net_income": 1440000,
+   "operating_cash_flow": -33821000,
+   "revenue": 2125905000,
+   "shares_diluted": 51829968,
+   "src": {
+    "capex": {
+     "accn": "0000730263-26-000037",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment"
+    },
+    "cash": {
+     "accn": "0000730263-26-000037",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "CashAndCashEquivalentsAtCarryingValue"
+    },
+    "equity": {
+     "accn": "0000730263-26-000037",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "StockholdersEquity"
+    },
+    "net_income": {
+     "accn": "0000730263-26-000037",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "NetIncomeLoss"
+    },
+    "operating_cash_flow": {
+     "accn": "0000730263-26-000037",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "NetCashProvidedByUsedInOperatingActivities"
+    },
+    "revenue": {
+     "accn": "0000730263-26-000037",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    "shares_diluted": {
+     "accn": "0000730263-26-000037",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+    },
+    "stock_comp": {
+     "accn": "0000730263-26-000037",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "ShareBasedCompensation"
+    },
+    "total_debt": {
+     "filed": "2026-12-08",
+     "tags": [
+      "LongTermDebtNoncurrent",
+      "LongTermDebtCurrent",
+      "OtherShortTermBorrowings"
+     ],
+     "values": {
+      "LongTermDebtCurrent": 2737000,
+      "LongTermDebtNoncurrent": 856178000,
+      "OtherShortTermBorrowings": 52694000
+     }
+    }
+   },
+   "start": "2026-08-01",
+   "stock_comp": 8544000,
+   "total_debt": 911609000
   }
  ],
  "v2_tags_used": {

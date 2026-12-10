@@ -67,14 +67,14 @@
   "total_liabilities": 0
  },
  "balance": {
-  "cash_and_sti": 669644,
-  "end": "2026-07-31",
-  "equity": 721720
+  "cash_and_sti": 655921,
+  "end": "2026-10-31",
+  "equity": 635410
  },
  "bank": false,
  "checks": {
-  "latest_quarter_end": "2026-07-31",
-  "quarter_age_days": 56,
+  "latest_quarter_end": "2026-10-31",
+  "quarter_age_days": 40,
   "reconciled_fy": null,
   "reconciles": "n/a",
   "revenue": "ok",
@@ -91,19 +91,19 @@
  ],
  "instances_merged": [],
  "latest_filing": {
-  "accn": "0001213900-26-098818",
-  "filed": "2026-09-10",
+  "accn": "0001213900-26-127691",
+  "filed": "2026-12-08",
   "form": "10-Q",
-  "report": "2026-07-31"
+  "report": "2026-10-31"
  },
  "market": {
   "ads_ratio": null,
-  "assets": 102096052.0,
+  "assets": 103000031.0,
   "classes": {
    "common": 12851250.0
   },
-  "cover_accession": "0001213900-26-098818",
-  "cover_date": "2026-09-10",
+  "cover_accession": "0001213900-26-127691",
+  "cover_date": "2026-12-08",
   "float_date": null,
   "float_filed": null,
   "note": null,
@@ -115,6 +115,18 @@
  },
  "name": "Vernal Capital Acquisition Corp.",
  "quarterly": [
+  {
+   "cash": 91719,
+   "filed": "2026-12-08",
+   "form": "10-Q",
+   "net_income": -45665,
+   "net_income_parent": -45665,
+   "operating_cash_flow": -23472,
+   "operating_income": -45665,
+   "period_end": "2025-10-31",
+   "total_equity": -20665,
+   "total_equity_parent": -20665
+  },
   {
    "cash": 16299,
    "current_assets": 16299,
@@ -160,6 +172,29 @@
    "total_debt_basis": "tagged",
    "total_equity": 721720,
    "total_equity_parent": 721720
+  },
+  {
+   "cash": 655921,
+   "current_assets": 719089,
+   "current_liabilities": 83679,
+   "filed": "2026-12-08",
+   "form": "10-Q",
+   "net_income": 862064,
+   "net_income_parent": 862064,
+   "operating_cash_flow": -13723,
+   "operating_income": -91338,
+   "period_end": "2026-10-31",
+   "retained_earnings": 635125,
+   "shares_diluted_adj": 12851250,
+   "shares_diluted_filled": 12851250,
+   "shares_diluted_filled_filed": "2026-12-08",
+   "shares_diluted_filled_source": "cover",
+   "shares_outstanding": 2851250,
+   "total_assets": 103000031,
+   "total_debt": 0,
+   "total_debt_basis": "tagged",
+   "total_equity": 635410,
+   "total_equity_parent": 635410
   }
  ],
  "sec_name": "Vernal Capital Acquisition Corp.",
@@ -254,6 +289,41 @@
  "v2_notes": [],
  "v2_quarterly": [
   {
+   "cash": 91719,
+   "cash_and_sti": 91719,
+   "end": "2025-10-31",
+   "equity": -20665,
+   "net_income": -41472,
+   "operating_cash_flow": -23472,
+   "src": {
+    "cash": {
+     "accn": "0001213900-26-127691",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+    },
+    "equity": {
+     "accn": "0001213900-26-127691",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "StockholdersEquity"
+    },
+    "net_income": {
+     "accn": "0001213900-26-127691",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "NetIncomeLoss"
+    },
+    "operating_cash_flow": {
+     "accn": "0001213900-26-127691",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "NetCashProvidedByUsedInOperatingActivities"
+    }
+   },
+   "start": "2025-08-01"
+  },
+  {
    "cash": 16299,
    "cash_and_sti": 16299,
    "end": "2026-04-30",
@@ -330,6 +400,42 @@
     }
    },
    "start": "2026-05-01"
+  },
+  {
+   "cash": 655921,
+   "cash_and_sti": 655921,
+   "end": "2026-10-31",
+   "equity": 635410,
+   "net_income": 862064,
+   "operating_cash_flow": -13723,
+   "src": {
+    "cash": {
+     "accn": "0001213900-26-127691",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+    },
+    "equity": {
+     "accn": "0001213900-26-127691",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "StockholdersEquity"
+    },
+    "net_income": {
+     "accn": "0001213900-26-127691",
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "NetIncomeLoss"
+    },
+    "operating_cash_flow": {
+     "accn": "0001213900-26-127691",
+     "derived": true,
+     "filed": "2026-12-08",
+     "form": "10-Q",
+     "tag": "NetCashProvidedByUsedInOperatingActivities"
+    }
+   },
+   "start": "2026-08-01"
   }
  ],
  "v2_tags_used": {
