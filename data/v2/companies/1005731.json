@@ -1403,7 +1403,7 @@
    "capex_as_filed": 23107000,
    "capex_as_filed_filed": "2026-09-29",
    "capex_filed": "2026-09-29",
-   "cash": 220686000,
+   "cash": 208353000,
    "cash_as_filed": 220686000,
    "cash_as_filed_filed": "2026-09-29",
    "credit_loss_provision": 5509000,
@@ -1450,6 +1450,9 @@
    "pretax_income_filed": "2026-09-29",
    "rd_expense": 55743000,
    "receivables": 60750000,
+   "restated": [
+    "cash"
+   ],
    "retained_earnings": 237253000,
    "retained_earnings_as_filed": 237253000,
    "retained_earnings_as_filed_filed": "2026-09-29",
@@ -1546,14 +1549,14 @@
   "total_liabilities": 16
  },
  "balance": {
-  "cash_and_sti": 220686000,
-  "end": "2026-07-31",
-  "equity": 377320000
+  "cash_and_sti": 199432000,
+  "end": "2026-10-31",
+  "equity": 402705000
  },
  "bank": false,
  "checks": {
-  "latest_quarter_end": "2026-07-31",
-  "quarter_age_days": 85,
+  "latest_quarter_end": "2026-10-31",
+  "quarter_age_days": 42,
   "reconciled_fy": 2026,
   "reconciles": "ok",
   "revenue": "ok",
@@ -1567,73 +1570,31 @@
  ],
  "instances_merged": [],
  "latest_filing": {
-  "accn": "0001437749-26-031469",
-  "filed": "2026-09-29",
-  "form": "10-K",
-  "report": "2026-07-31"
+  "accn": "0001437749-26-039359",
+  "filed": "2026-12-10",
+  "form": "10-Q",
+  "report": "2026-10-31"
  },
  "market": {
   "ads_ratio": null,
-  "assets": 764257000.0,
+  "assets": 799398000.0,
   "classes": {
    "CommonClassAMember": 1574326.0,
-   "CommonClassBMember": 23264360.0
+   "CommonClassBMember": 23277961.0
   },
-  "cover_accession": "0001437749-26-031469",
-  "cover_date": "2026-09-21",
+  "cover_accession": "0001437749-26-039359",
+  "cover_date": "2026-12-03",
   "float_date": "2026-01-31",
   "float_filed": "2026-09-29",
   "note": null,
   "public_float": 915300000.0,
   "revenue": 1297960000.0,
-  "shares_cover": 24838686.0,
-  "shares_total": 24838686.0,
+  "shares_cover": 24852287.0,
+  "shares_total": 24852287.0,
   "size_gate": "float"
  },
  "name": "IDT CORP",
  "quarterly": [
-  {
-   "buybacks": 2851000,
-   "capex": 4322000,
-   "capex_filed": "2023-12-11",
-   "cash": 121668000,
-   "current_assets": 382175000,
-   "current_liabilities": 275934000,
-   "d_and_a": 5047000,
-   "eps_diluted": 0.3,
-   "filed": "2024-12-10",
-   "form": "10-Q",
-   "goodwill": 26311000,
-   "gross_profit": 93994000,
-   "income_tax": 3947000,
-   "long_term_investments": 8150000,
-   "net_income": 7659000,
-   "net_income_incl_nci": 8476000,
-   "net_income_parent": 7659000,
-   "net_interest_income": 844000,
-   "operating_cash_flow": 14875000,
-   "operating_income": 17165000,
-   "operating_leases": 5078000,
-   "period_end": "2023-10-31",
-   "pretax_income": 12423000,
-   "rd_expense": 12410000,
-   "receivables": 35328000,
-   "retained_earnings": 32321000,
-   "revenue": 301205000,
-   "revenue_filed": "2023-12-11",
-   "sga_expense": 64378000,
-   "shares_diluted": 25277000,
-   "shares_diluted_adj": 25277000,
-   "shares_diluted_filled": 25277000,
-   "shares_diluted_filled_filed": "2024-12-10",
-   "shares_diluted_filled_source": "shares_diluted",
-   "stock_comp": 771000,
-   "total_assets": 499046000,
-   "total_equity": 200045000,
-   "total_equity_incl_nci": 206967000,
-   "total_equity_parent": 200045000,
-   "total_liabilities": 281500000
-  },
   {
    "buybacks": 319000,
    "capex": 4563000,
@@ -1937,6 +1898,7 @@
    "capex": 5821000,
    "capex_filed": "2025-12-10",
    "cash": 189273000,
+   "credit_loss_provision": 929000,
    "current_assets": 550529000,
    "current_liabilities": 305423000,
    "d_and_a": 5305000,
@@ -1961,12 +1923,12 @@
    "receivables": 42562000,
    "retained_earnings": 177972000,
    "revenue": 322752000,
-   "revenue_filed": "2025-12-10",
+   "revenue_filed": "2026-12-10",
    "sga_expense": 74007000,
    "shares_diluted": 25193000,
    "shares_diluted_adj": 25193000,
    "shares_diluted_filled": 25193000,
-   "shares_diluted_filled_filed": "2025-12-10",
+   "shares_diluted_filled_filed": "2026-12-10",
    "shares_diluted_filled_source": "shares_diluted",
    "stock_comp": 2015000,
    "total_assets": 654913000,
@@ -2062,7 +2024,7 @@
   {
    "capex": 6037000,
    "capex_filed": "2026-09-29",
-   "cash": 220686000,
+   "cash": 208353000,
    "current_assets": 655366000,
    "current_liabilities": 351879000,
    "d_and_a": 5347000,
@@ -2099,9 +2061,51 @@
    "total_equity_incl_nci": 396110000,
    "total_equity_parent": 377320000,
    "total_liabilities": 356305000
+  },
+  {
+   "capex": 6121000,
+   "capex_filed": "2026-12-10",
+   "cash": 199432000,
+   "credit_loss_provision": 738000,
+   "current_assets": 687517000,
+   "current_liabilities": 359293000,
+   "d_and_a": 5963000,
+   "dividends_paid": 1739000,
+   "eps_diluted": 1.11,
+   "filed": "2026-12-10",
+   "form": "10-Q",
+   "goodwill": 26437000,
+   "gross_profit": 136568000,
+   "income_tax": 9644000,
+   "long_term_investments": 9633000,
+   "net_income": 27716000,
+   "net_income_incl_nci": 30202000,
+   "net_income_parent": 27716000,
+   "operating_cash_flow": 28755000,
+   "operating_income": 37192000,
+   "operating_leases": 1465000,
+   "period_end": "2026-10-31",
+   "pretax_income": 39846000,
+   "rd_expense": 14137000,
+   "receivables": 65133000,
+   "retained_earnings": 263230000,
+   "revenue": 347639000,
+   "revenue_filed": "2026-12-10",
+   "sga_expense": 84805000,
+   "shares_diluted": 24949000,
+   "shares_diluted_adj": 24949000,
+   "shares_diluted_filled": 24949000,
+   "shares_diluted_filled_filed": "2026-12-10",
+   "shares_diluted_filled_source": "shares_diluted",
+   "stock_comp": 1803000,
+   "total_assets": 799398000,
+   "total_equity": 402705000,
+   "total_equity_incl_nci": 423532000,
+   "total_equity_parent": 402705000,
+   "total_liabilities": 363775000
   }
  ],
- "sec_name": "IDT Corporation",
+ "sec_name": "IDT CORP",
  "sic": "4813",
  "sic_description": "Telephone Communications (No Radiotelephone)",
  "splits": [],
@@ -2177,63 +2181,64 @@
  ],
  "ttm": {
   "capex": {
-   "end": "2026-07-31",
-   "filed": "2026-09-29",
-   "method": "fiscal_year",
+   "end": "2026-10-31",
+   "filed": "2026-12-10",
+   "method": "four_quarters",
    "tags": [
     "PaymentsToAcquirePropertyPlantAndEquipment"
    ],
-   "val": 23107000
+   "val": 23407000
   },
   "fcf": {
-   "end": "2026-07-31",
-   "method": "fiscal_year",
-   "val": 67962000
+   "end": "2026-10-31",
+   "method": "four_quarters",
+   "val": 106556000
   },
   "net_income": {
-   "end": "2026-07-31",
-   "filed": "2026-09-29",
-   "method": "fiscal_year",
+   "end": "2026-10-31",
+   "filed": "2026-12-10",
+   "method": "four_quarters",
    "tags": [
     "NetIncomeLoss"
    ],
-   "val": 86633000
+   "val": 91987000
   },
   "operating_cash_flow": {
-   "end": "2026-07-31",
-   "filed": "2026-09-29",
-   "method": "fiscal_year",
+   "end": "2026-10-31",
+   "filed": "2026-12-10",
+   "method": "four_quarters",
    "tags": [
     "NetCashProvidedByUsedInOperatingActivities"
    ],
-   "val": 91069000
+   "val": 129963000
   },
   "revenue": {
-   "end": "2026-07-31",
-   "filed": "2026-09-29",
-   "method": "fiscal_year",
+   "end": "2026-10-31",
+   "filed": "2026-12-10",
+   "method": "four_quarters",
    "tags": [
-    "RevenueFromContractWithCustomerIncludingAssessedTax"
+    "RevenueFromContractWithCustomerIncludingAssessedTax",
+    "Revenues"
    ],
-   "val": 1297960000
+   "val": 1322847000
   },
   "shares_diluted": {
-   "end": "2026-07-31",
-   "filed": "2026-09-29",
-   "method": "fiscal_year",
+   "end": "2026-10-31",
+   "filed": "2026-12-10",
+   "method": "latest_quarter",
    "tags": [
     "WeightedAverageNumberOfDilutedSharesOutstanding"
    ],
-   "val": 25023000
+   "val": 24949000
   },
   "stock_comp": {
-   "end": "2026-07-31",
-   "filed": "2026-09-29",
-   "method": "fiscal_year",
+   "end": "2026-10-31",
+   "filed": "2026-12-10",
+   "method": "four_quarters",
    "tags": [
     "ShareBasedCompensation"
    ],
-   "val": 10544000
+   "val": 10332000
   }
  },
  "v2_annual": [
@@ -3419,8 +3424,8 @@
   },
   {
    "capex": 23107000,
-   "cash": 220686000,
-   "cash_and_sti": 220686000,
+   "cash": 208353000,
+   "cash_and_sti": 208353000,
    "end": "2026-07-31",
    "equity": 377320000,
    "fcf": 67962000,
@@ -3436,9 +3441,11 @@
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
     },
     "cash": {
-     "accn": "0001437749-26-031469",
-     "filed": "2026-09-29",
-     "form": "10-K",
+     "accn": "0001437749-26-039359",
+     "filed": "2026-12-10",
+     "first_filed": "2026-09-29",
+     "first_val": 220686000,
+     "form": "10-Q",
      "tag": "CashAndCashEquivalentsAtCarryingValue"
     },
     "equity": {
@@ -7932,10 +7939,10 @@
      "tag": "NetCashProvidedByUsedInOperatingActivities"
     },
     "revenue": {
-     "accn": "0001493152-25-027060",
-     "filed": "2025-12-10",
+     "accn": "0001437749-26-039359",
+     "filed": "2026-12-10",
      "form": "10-Q",
-     "tag": "Revenues"
+     "tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
     },
     "shares_diluted": {
      "accn": "0001493152-25-027060",
@@ -8089,8 +8096,8 @@
   },
   {
    "capex": 6037000,
-   "cash": 220686000,
-   "cash_and_sti": 220686000,
+   "cash": 208353000,
+   "cash_and_sti": 208353000,
    "end": "2026-07-31",
    "equity": 377320000,
    "fcf": 38369000,
@@ -8106,9 +8113,11 @@
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
     },
     "cash": {
-     "accn": "0001437749-26-031469",
-     "filed": "2026-09-29",
-     "form": "10-K",
+     "accn": "0001437749-26-039359",
+     "filed": "2026-12-10",
+     "first_filed": "2026-09-29",
+     "first_val": 220686000,
+     "form": "10-Q",
      "tag": "CashAndCashEquivalentsAtCarryingValue"
     },
     "equity": {
@@ -8148,6 +8157,70 @@
    },
    "start": "2026-05-01",
    "stock_comp": 1761000
+  },
+  {
+   "capex": 6121000,
+   "cash": 199432000,
+   "cash_and_sti": 199432000,
+   "end": "2026-10-31",
+   "equity": 402705000,
+   "fcf": 22634000,
+   "net_income": 27716000,
+   "operating_cash_flow": 28755000,
+   "revenue": 347639000,
+   "shares_diluted": 24949000,
+   "src": {
+    "capex": {
+     "accn": "0001437749-26-039359",
+     "filed": "2026-12-10",
+     "form": "10-Q",
+     "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
+    },
+    "cash": {
+     "accn": "0001437749-26-039359",
+     "filed": "2026-12-10",
+     "form": "10-Q",
+     "tag": "CashAndCashEquivalentsAtCarryingValue"
+    },
+    "equity": {
+     "accn": "0001437749-26-039359",
+     "filed": "2026-12-10",
+     "form": "10-Q",
+     "tag": "StockholdersEquity"
+    },
+    "net_income": {
+     "accn": "0001437749-26-039359",
+     "filed": "2026-12-10",
+     "form": "10-Q",
+     "tag": "NetIncomeLoss"
+    },
+    "operating_cash_flow": {
+     "accn": "0001437749-26-039359",
+     "filed": "2026-12-10",
+     "form": "10-Q",
+     "tag": "NetCashProvidedByUsedInOperatingActivities"
+    },
+    "revenue": {
+     "accn": "0001437749-26-039359",
+     "filed": "2026-12-10",
+     "form": "10-Q",
+     "tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
+    },
+    "shares_diluted": {
+     "accn": "0001437749-26-039359",
+     "filed": "2026-12-10",
+     "form": "10-Q",
+     "tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+    },
+    "stock_comp": {
+     "accn": "0001437749-26-039359",
+     "filed": "2026-12-10",
+     "form": "10-Q",
+     "tag": "ShareBasedCompensation"
+    }
+   },
+   "start": "2026-08-01",
+   "stock_comp": 1803000
   }
  ],
  "v2_tags_used": {
