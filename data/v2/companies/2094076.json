@@ -67,14 +67,14 @@
   "total_liabilities": 0
  },
  "balance": {
-  "cash_and_sti": 545960,
-  "end": "2026-07-31",
-  "equity": -3096695
+  "cash_and_sti": 391274,
+  "end": "2026-10-31",
+  "equity": -3281431
  },
  "bank": false,
  "checks": {
-  "latest_quarter_end": "2026-07-31",
-  "quarter_age_days": 56,
+  "latest_quarter_end": "2026-10-31",
+  "quarter_age_days": 43,
   "reconciled_fy": null,
   "reconciles": "n/a",
   "revenue": "ok",
@@ -91,19 +91,19 @@
  ],
  "instances_merged": [],
  "latest_filing": {
-  "accn": "0001493152-26-042538",
-  "filed": "2026-09-14",
+  "accn": "0001493152-26-056381",
+  "filed": "2026-12-11",
   "form": "10-Q",
-  "report": "2026-07-31"
+  "report": "2026-10-31"
  },
  "market": {
   "ads_ratio": null,
-  "assets": 107005028.0,
+  "assets": 107823707.0,
   "classes": {
    "common": 13501250.0
   },
-  "cover_accession": "0001493152-26-042538",
-  "cover_date": "2026-09-14",
+  "cover_accession": "0001493152-26-056381",
+  "cover_date": "2026-12-11",
   "float_date": null,
   "float_filed": null,
   "note": null,
@@ -161,6 +161,29 @@
    "total_equity": -3096695,
    "total_equity_parent": -3096695,
    "total_liabilities": 3728731
+  },
+  {
+   "current_assets": 456381,
+   "current_liabilities": 62812,
+   "filed": "2026-12-11",
+   "form": "10-Q",
+   "interest_expense": 0,
+   "long_term_investments": 107367326,
+   "net_income": 809598,
+   "net_income_parent": 809598,
+   "operating_cash_flow": -147551,
+   "operating_income": -184736,
+   "period_end": "2026-10-31",
+   "retained_earnings": -3281731,
+   "shares_diluted_adj": 13501250,
+   "shares_diluted_filled": 13501250,
+   "shares_diluted_filled_filed": "2026-12-11",
+   "shares_diluted_filled_source": "cover",
+   "shares_outstanding": 3001250,
+   "total_assets": 107823707,
+   "total_equity": -3281431,
+   "total_equity_parent": -3281431,
+   "total_liabilities": 3737812
   }
  ],
  "sec_name": "Starlink AI Acquisition Corporation",
@@ -331,6 +354,42 @@
     }
    },
    "start": "2026-05-01"
+  },
+  {
+   "cash": 391274,
+   "cash_and_sti": 391274,
+   "end": "2026-10-31",
+   "equity": -3281431,
+   "net_income": 809598,
+   "operating_cash_flow": -147551,
+   "src": {
+    "cash": {
+     "accn": "0001493152-26-056381",
+     "filed": "2026-12-11",
+     "form": "10-Q",
+     "tag": "Cash"
+    },
+    "equity": {
+     "accn": "0001493152-26-056381",
+     "filed": "2026-12-11",
+     "form": "10-Q",
+     "tag": "StockholdersEquity"
+    },
+    "net_income": {
+     "accn": "0001493152-26-056381",
+     "filed": "2026-12-11",
+     "form": "10-Q",
+     "tag": "NetIncomeLoss"
+    },
+    "operating_cash_flow": {
+     "accn": "0001493152-26-056381",
+     "derived": true,
+     "filed": "2026-12-11",
+     "form": "10-Q",
+     "tag": "NetCashProvidedByUsedInOperatingActivities"
+    }
+   },
+   "start": "2026-08-01"
   }
  ],
  "v2_tags_used": {

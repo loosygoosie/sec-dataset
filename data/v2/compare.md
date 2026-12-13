@@ -1,9 +1,9 @@
-# v2 vs data/companies (2026-12-12)
+# v2 vs data/companies (2026-12-13)
 
 For every universe company, the fields where pipeline v2 and the old build differ by more than 5% (or one side is missing): revenue and capex of the latest fiscal year both have, total debt at the latest balance date both have, and shares (old: latest quarterly shares_outstanding; v2: the latest cover's classes added up, before class weights and ADS ratios). The parallel week is judged on this file: each row is either a v2 fix (say which in the review) or a v2 bug.
 
-- companies: 2503; with a difference: 1323
-- by field: capex 105, file 313, revenue 185, shares 660, total_debt 277
+- companies: 2504; with a difference: 1324
+- by field: capex 105, file 314, revenue 185, shares 660, total_debt 277
 
 | ticker | field | period | old | v2 | diff % |
 |---|---|---|---|---|---|
@@ -128,7 +128,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | CAH | shares | 2026-10-31 | - | 0.23B | - |
 | GM | total_debt | - / 2025-12-31 | - | 131.57B | - |
 | NAVI | file | - | - | - | - |
-| KR | shares | 2026-09-15 | - | 0.59B | - |
+| KR | shares | 2026-12-08 | - | 0.58B | - |
 | LHX | revenue | 2026-01-02 | - | 21.86B | - |
 | LCU | total_debt | - / 2023-12-31 | - | 0 | - |
 | GLW | shares | 2026-10-23 | - | 0.86B | - |
@@ -668,6 +668,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | LEU | shares | 2026-11-01 | - | 20.6M | - |
 | ZETA | shares | 2026-11-02 | - | 0.51B | - |
 | SEZL | total_debt | - / 2024-12-31 | - | 0 | - |
+| GBC | file | - | - | - | - |
 | GPOR | capex | 2025-12-31 | - | 0.53B | - |
 | DBX | total_debt | 2024-09-30 / - | 1.39B | - | - |
 | DBX | shares | 2026-11-02 | - | 0.22B | - |
