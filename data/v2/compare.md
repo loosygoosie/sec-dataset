@@ -1,9 +1,9 @@
-# v2 vs data/companies (2026-12-13)
+# v2 vs data/companies (2026-12-14)
 
 For every universe company, the fields where pipeline v2 and the old build differ by more than 5% (or one side is missing): revenue and capex of the latest fiscal year both have, total debt at the latest balance date both have, and shares (old: latest quarterly shares_outstanding; v2: the latest cover's classes added up, before class weights and ADS ratios). The parallel week is judged on this file: each row is either a v2 fix (say which in the review) or a v2 bug.
 
-- companies: 2504; with a difference: 1324
-- by field: capex 105, file 314, revenue 185, shares 660, total_debt 277
+- companies: 2504; with a difference: 1321
+- by field: capex 104, file 314, revenue 184, shares 657, total_debt 277
 
 | ticker | field | period | old | v2 | diff % |
 |---|---|---|---|---|---|
@@ -162,7 +162,6 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | CHTR | shares | 2026-09-30 | - | 0.11B | - |
 | ED | total_debt | 2026-09-30 | 0.39B | 0.64B | 63.8 |
 | HIG | shares | 2026-10-23 | - | 0.27B | - |
-| CPRT | shares | 2026-12-08 | 0.93B | 0.87B | -5.8 |
 | NET | shares | 2026-10-22 | - | 0.36B | - |
 | SYY | shares | 2026-10-16 | - | 0.49B | - |
 | EQT | shares | 2026-10-20 | - | 0.63B | - |
@@ -376,7 +375,6 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | MOG-A | shares | 2026-11-11 | - | 31.5M | - |
 | SCCO | shares | 2026-10-29 | - | 0.84B | - |
 | NYT | shares | 2026-10-30 | - | 0.16B | - |
-| GME | shares | 2026-12-03 | 0.45B | 0.50B | 12.4 |
 | WCC | shares | 2026-10-28 | - | 48.7M | - |
 | AYI | shares | 2026-10-20 | - | 29.7M | - |
 | NFG | total_debt | 2026-09-30 | 3.60B | 3.95B | 9.7 |
@@ -693,7 +691,6 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | NARA | file | - | - | - | - |
 | WSBC | revenue | 2025-12-31 | 1.27B | 0.98B | -22.9 |
 | WSBC | total_debt | 2026-09-30 | 2.37B | 0.11B | -95.2 |
-| KFY | shares | 2026-12-04 | 50.8M | 54.6M | 7.5 |
 | MHO | shares | 2026-10-21 | - | 25.0M | - |
 | NHI | capex | 2025-12-31 | 0.35B | 0.29B | -15.3 |
 | DJT | total_debt | 2026-09-30 | 0.98B | 0 | -100.0 |
@@ -891,7 +888,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | BHE | capex | 2025-12-31 | 38.5M | 35.6M | -7.6 |
 | SG | shares | 2026-11-02 | - | 0.12B | - |
 | PD | shares | 2026-12-01 | 84.6M | 78.1M | -7.8 |
-| NAVN | total_debt | 2026-07-31 | 0.13B | 0.9M | -99.3 |
+| NAVN | total_debt | 2026-10-31 | 0.14B | 0.1M | -99.9 |
 | NAVN | shares | 2026-12-03 | 45.8M | 0.26B | 477.0 |
 | NTST | capex | 2025-12-31 | 6.9M | 52,000 | -99.2 |
 | IRON | shares | 2026-10-29 | 38.6M | 45.5M | 17.9 |
@@ -1284,7 +1281,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | AMAC | file | - | - | - | - |
 | BDCI | shares | 2026-11-10 | - | 34.7M | - |
 | GIW | file | - | - | - | - |
-| WOOF | total_debt | 2026-08-01 | 12.1M | 0.60B | 4896.5 |
+| WOOF | total_debt | 2026-10-31 | 2.8M | 0.59B | 21405.2 |
 | WOOF | shares | 2026-12-07 | - | 0.33B | - |
 | ARTC | file | - | - | - | - |
 | SORN | file | - | - | - | - |
@@ -1350,8 +1347,6 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | XSLL | file | - | - | - | - |
 | OFRM | file | - | - | - | - |
 | PAII | file | - | - | - | - |
-| JACK | revenue | 2025-09-28 | 1.47B | 1.15B | -21.2 |
-| JACK | capex | 2025-09-28 | 88.2M | 77.8M | -11.8 |
 | JACK | shares | 2026-12-02 | 83.3M | 19.3M | -76.8 |
 | MTAK | file | - | - | - | - |
 | DNMX | file | - | - | - | - |
