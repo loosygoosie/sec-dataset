@@ -67,14 +67,14 @@
   "total_liabilities": 0
  },
  "balance": {
-  "cash_and_sti": 242332,
-  "end": "2026-07-31",
-  "equity": 284403
+  "cash_and_sti": 180332,
+  "end": "2026-10-31",
+  "equity": -87776
  },
  "bank": false,
  "checks": {
-  "latest_quarter_end": "2026-07-31",
-  "quarter_age_days": 56,
+  "latest_quarter_end": "2026-10-31",
+  "quarter_age_days": 45,
   "reconciled_fy": null,
   "reconciles": "n/a",
   "revenue": "ok",
@@ -91,19 +91,19 @@
  ],
  "instances_merged": [],
  "latest_filing": {
-  "accn": "0001829126-26-010280",
-  "filed": "2026-09-21",
+  "accn": "0001829126-26-013417",
+  "filed": "2026-12-14",
   "form": "10-Q",
-  "report": "2026-07-31"
+  "report": "2026-10-31"
  },
  "market": {
   "ads_ratio": null,
-  "assets": 117247489.0,
+  "assets": 118173814.0,
   "classes": {
    "common": 16040000.0
   },
-  "cover_accession": "0001829126-26-010280",
-  "cover_date": "2026-09-21",
+  "cover_accession": "0001829126-26-013417",
+  "cover_date": "2026-12-14",
   "float_date": null,
   "float_filed": null,
   "note": null,
@@ -115,6 +115,19 @@
  },
  "name": "QuasarEdge Acquisition Corp",
  "quarterly": [
+  {
+   "cash": 50699,
+   "filed": "2026-12-14",
+   "form": "10-Q",
+   "net_income": -41809,
+   "net_income_incl_nci": -41809,
+   "net_income_parent": -41809,
+   "operating_cash_flow": -41809,
+   "operating_income": -41809,
+   "period_end": "2025-10-31",
+   "total_equity": -16809,
+   "total_equity_parent": -16809
+  },
   {
    "cash": 810746,
    "current_liabilities": 38065,
@@ -158,6 +171,28 @@
    "total_assets": 117247489,
    "total_equity": 284403,
    "total_equity_parent": 284403
+  },
+  {
+   "cash": 180332,
+   "current_liabilities": 404725,
+   "filed": "2026-12-14",
+   "form": "10-Q",
+   "net_income": 720618,
+   "net_income_incl_nci": 720618,
+   "net_income_parent": 720618,
+   "net_interest_income": 1092797,
+   "operating_cash_flow": -62000,
+   "operating_income": -372179,
+   "period_end": "2026-10-31",
+   "retained_earnings": 61770,
+   "shares_diluted_adj": 16040000,
+   "shares_diluted_filled": 16040000,
+   "shares_diluted_filled_filed": "2026-12-14",
+   "shares_diluted_filled_source": "cover",
+   "shares_outstanding": 4540000,
+   "total_assets": 118173814,
+   "total_equity": -87776,
+   "total_equity_parent": -87776
   }
  ],
  "sec_name": "QuasarEdge Acquisition Corporation",
@@ -242,6 +277,41 @@
  "v2_notes": [],
  "v2_quarterly": [
   {
+   "cash": 50699,
+   "cash_and_sti": 50699,
+   "end": "2025-10-31",
+   "equity": -16809,
+   "net_income": -41809,
+   "operating_cash_flow": -41809,
+   "src": {
+    "cash": {
+     "accn": "0001829126-26-013417",
+     "filed": "2026-12-14",
+     "form": "10-Q",
+     "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+    },
+    "equity": {
+     "accn": "0001829126-26-013417",
+     "filed": "2026-12-14",
+     "form": "10-Q",
+     "tag": "StockholdersEquity"
+    },
+    "net_income": {
+     "accn": "0001829126-26-013417",
+     "filed": "2026-12-14",
+     "form": "10-Q",
+     "tag": "NetIncomeLoss"
+    },
+    "operating_cash_flow": {
+     "accn": "0001829126-26-013417",
+     "filed": "2026-12-14",
+     "form": "10-Q",
+     "tag": "NetCashProvidedByUsedInOperatingActivities"
+    }
+   },
+   "start": "2025-08-08"
+  },
+  {
    "cash": 810746,
    "cash_and_sti": 810746,
    "end": "2026-04-30",
@@ -311,6 +381,42 @@
     }
    },
    "start": "2026-05-01"
+  },
+  {
+   "cash": 180332,
+   "cash_and_sti": 180332,
+   "end": "2026-10-31",
+   "equity": -87776,
+   "net_income": 720618,
+   "operating_cash_flow": -62000,
+   "src": {
+    "cash": {
+     "accn": "0001829126-26-013417",
+     "filed": "2026-12-14",
+     "form": "10-Q",
+     "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+    },
+    "equity": {
+     "accn": "0001829126-26-013417",
+     "filed": "2026-12-14",
+     "form": "10-Q",
+     "tag": "StockholdersEquity"
+    },
+    "net_income": {
+     "accn": "0001829126-26-013417",
+     "filed": "2026-12-14",
+     "form": "10-Q",
+     "tag": "NetIncomeLoss"
+    },
+    "operating_cash_flow": {
+     "accn": "0001829126-26-013417",
+     "derived": true,
+     "filed": "2026-12-14",
+     "form": "10-Q",
+     "tag": "NetCashProvidedByUsedInOperatingActivities"
+    }
+   },
+   "start": "2026-08-01"
   }
  ],
  "v2_tags_used": {

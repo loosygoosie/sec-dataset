@@ -1,9 +1,9 @@
-# v2 vs data/companies (2026-12-14)
+# v2 vs data/companies (2026-12-15)
 
 For every universe company, the fields where pipeline v2 and the old build differ by more than 5% (or one side is missing): revenue and capex of the latest fiscal year both have, total debt at the latest balance date both have, and shares (old: latest quarterly shares_outstanding; v2: the latest cover's classes added up, before class weights and ADS ratios). The parallel week is judged on this file: each row is either a v2 fix (say which in the review) or a v2 bug.
 
-- companies: 2504; with a difference: 1321
-- by field: capex 104, file 314, revenue 184, shares 657, total_debt 277
+- companies: 2504; with a difference: 1322
+- by field: capex 104, file 315, revenue 184, shares 657, total_debt 277
 
 | ticker | field | period | old | v2 | diff % |
 |---|---|---|---|---|---|
@@ -1428,9 +1428,9 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | WPAC | file | - | - | - | - |
 | LKSP | shares | 2026-11-16 | - | 15.7M | - |
 | WENC | file | - | - | - | - |
+| QRED | file | - | - | - | - |
 | CEPS | shares | 2026-11-16 | - | 14.7M | - |
 | GLED | file | - | - | - | - |
-| QRED | file | - | - | - | - |
 | ALPX | file | - | - | - | - |
 | TRAD | shares | 2026-10-27 | 3.1M | 14.6M | 366.6 |
 | NCO | file | - | - | - | - |
@@ -1536,6 +1536,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | FLSC | file | - | - | - | - |
 | SCQC | file | - | - | - | - |
 | TCXB | file | - | - | - | - |
+| BHAIU | file | - | - | - | - |
 | PAXG | file | - | - | - | - |
 | ACCV | file | - | - | - | - |
 | PBT | file | - | - | - | - |
