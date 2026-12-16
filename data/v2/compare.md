@@ -1,9 +1,9 @@
-# v2 vs data/companies (2026-12-15)
+# v2 vs data/companies (2026-12-16)
 
 For every universe company, the fields where pipeline v2 and the old build differ by more than 5% (or one side is missing): revenue and capex of the latest fiscal year both have, total debt at the latest balance date both have, and shares (old: latest quarterly shares_outstanding; v2: the latest cover's classes added up, before class weights and ADS ratios). The parallel week is judged on this file: each row is either a v2 fix (say which in the review) or a v2 bug.
 
 - companies: 2504; with a difference: 1322
-- by field: capex 104, file 315, revenue 184, shares 657, total_debt 277
+- by field: capex 104, file 315, revenue 184, shares 657, total_debt 278
 
 | ticker | field | period | old | v2 | diff % |
 |---|---|---|---|---|---|
@@ -483,6 +483,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | TRNO | capex | 2025-12-31 | 70.0M | 63.4M | -9.4 |
 | TRNO | total_debt | 2026-09-30 | 0.90B | 1.36B | 51.7 |
 | H | shares | 2026-10-23 | - | 93.4M | - |
+| THO | total_debt | 2026-10-31 | 0.87B | 0.91B | 5.2 |
 | THO | shares | 2026-11-30 | - | 51.8M | - |
 | MDGL | total_debt | 2026-09-30 | 0.47B | 0.34B | -27.2 |
 | LFUS | shares | 2026-10-23 | - | 25.4M | - |
