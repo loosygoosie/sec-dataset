@@ -2,8 +2,8 @@
 
 For every universe company, the fields where pipeline v2 and the old build differ by more than 5% (or one side is missing): revenue and capex of the latest fiscal year both have, total debt at the latest balance date both have, and shares (old: latest quarterly shares_outstanding; v2: the latest cover's classes added up, before class weights and ADS ratios). The parallel week is judged on this file: each row is either a v2 fix (say which in the review) or a v2 bug.
 
-- companies: 2504; with a difference: 1322
-- by field: capex 104, file 315, revenue 184, shares 657, total_debt 278
+- companies: 2502; with a difference: 1322
+- by field: capex 103, file 315, revenue 184, shares 657, total_debt 279
 
 | ticker | field | period | old | v2 | diff % |
 |---|---|---|---|---|---|
@@ -27,6 +27,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | BAC | total_debt | 2026-09-30 | 318.69B | 380.92B | 19.5 |
 | CIVB | revenue | 2025-12-31 | 0.22B | 0.17B | -21.9 |
 | CIVB | shares | 2026-11-01 | - | 20.7M | - |
+| ORCL | total_debt | 2026-11-30 | 10.00B | 134.85B | 1248.5 |
 | ABBV | shares | 2026-10-26 | - | 1.77B | - |
 | KO | shares | 2026-10-26 | - | 4.30B | - |
 | PM | total_debt | 2026-09-30 | 45.04B | 47.56B | 5.6 |
@@ -1289,7 +1290,6 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | TLNC | file | - | - | - | - |
 | GIX | file | - | - | - | - |
 | CAII | file | - | - | - | - |
-| DSGR | capex | 2025-12-31 | 21.0M | 40.5M | 92.7 |
 | DSAC | file | - | - | - | - |
 | IACQ | file | - | - | - | - |
 | GCO | shares | 2026-11-27 | - | 10.8M | - |
@@ -1457,7 +1457,6 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | VECA | file | - | - | - | - |
 | FTHA | file | - | - | - | - |
 | BHAV | file | - | - | - | - |
-| RFAM | file | - | - | - | - |
 | TLAC | file | - | - | - | - |
 | MYX | file | - | - | - | - |
 | EWAV | file | - | - | - | - |
@@ -1520,6 +1519,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | FBDT | file | - | - | - | - |
 | VIDA | file | - | - | - | - |
 | TTRX | total_debt | 2026-09-30 | 7.3M | 6.2M | -14.8 |
+| TLWR | file | - | - | - | - |
 | RTSN | file | - | - | - | - |
 | PIII | capex | 2025-12-31 | - | -79,000 | - |
 | PIII | shares | 2026-11-04 | - | 7.3M | - |
@@ -1537,7 +1537,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | FLSC | file | - | - | - | - |
 | SCQC | file | - | - | - | - |
 | TCXB | file | - | - | - | - |
-| BHAIU | file | - | - | - | - |
+| BHAI | file | - | - | - | - |
 | PAXG | file | - | - | - | - |
 | ACCV | file | - | - | - | - |
 | PBT | file | - | - | - | - |
