@@ -1,4 +1,4 @@
-# Pipeline v2 2026-12-18
+# Pipeline v2 2026-12-19
 
 ## ALARMS
 
@@ -12,12 +12,12 @@
 - debt_too_small_for_interest: 29 companies (interest is over 25% of the debt v2 found): GE, TMUS, ED, BAX, ALLY, SF, CRBG, KNX, CDE, AN, QVCG, ORA, SNEX, FRHC, AVA, CACC, VAL, NAVN, CALY, CIM, COLL, PMT, PFLT, QURE, GOLD, TRLV, NFE, KODK, RDNW
 - interest_but_no_debt: 34 companies pay interest but v2 found no debt: BRK-B, KKR, PCAR, AIG, GM, ALNY, F, TXT, CG, NLY, TEM, OHI, CUBE, LAD, AES, ARWR, AHR, COLD, CNK, HIW, ALH, UE, CCOI, HHH, BANR, PCT, DX, PLUG, HPP, OPY, KREF, OPEN, ARES, TTEC
 
-- run: 8 min
-- universe: 2502 companies that could be S&P-sized (no prices: fmp draws the $22.7B line with Robinhood's); by size gate: assets 127, float 1841, no_float 373, revenue 161
-- cover instances: 24 fetched of 4768 needed (the rest from the cache); 11 dropped from the cache
-- dropped before the universe: commodity_trust 99, no_listed_common_ticker 750, no_recent_10q 196, partnership 39, too_small_sec_figures 1857
-- TTM coverage: revenue 2103/2502, net_income 2246/2502, operating_cash_flow 2214/2502, capex 2035/2502, stock_comp 2099/2502, shares_diluted 2305/2502; total_debt 1852/2502
-- changes this run: entered_universe 1, fact_change 67, left_universe 1, new_filing 9
+- run: 7 min
+- universe: 2503 companies that could be S&P-sized (no prices: fmp draws the $22.7B line with Robinhood's); by size gate: assets 127, float 1841, no_float 374, revenue 161
+- cover instances: 20 fetched of 4769 needed (the rest from the cache); 6 dropped from the cache
+- dropped before the universe: commodity_trust 99, no_listed_common_ticker 747, no_recent_10q 200, partnership 39, too_small_sec_figures 1855
+- TTM coverage: revenue 2103/2503, net_income 2246/2503, operating_cash_flow 2214/2503, capex 2035/2503, stock_comp 2099/2503, shares_diluted 2306/2503; total_debt 1852/2503
+- changes this run: entered_universe 1, fact_change 42, new_filing 6
 
 ## Filing library
 
@@ -81,6 +81,7 @@
 - PS PERSHING SQUARE INC.: no_revenue (file written, flagged)
 - LMRI Lumexa Imaging Holdings, Inc.: no_revenue (file written, flagged)
 - EROK EagleRock Land, LLC: no_revenue (file written, flagged)
+- NACB National Capital Bancorp, Inc.: no_revenue (file written, flagged)
 - NVRI Enviri Corp: no_revenue (file written, flagged)
 - TMC TMC the metals Co Inc.: no_revenue (file written, flagged)
 - MSDL Morgan Stanley Direct Lending Fund: no_revenue (file written, flagged)
@@ -451,7 +452,7 @@
 - ISRG: no_debt_tagged
 - VZ: stale_capex, stale_stock_comp
 - CAT: no_debt_tagged
-- DIS: revenue_unverified_2026-10-03, revenue_unverified_2024-09-28, revenue_unverified_2025-09-27
+- DIS: revenue_unverified_2024-09-28, revenue_unverified_2025-09-27, revenue_unverified_2026-10-03
 - SPGI: quarters_off_year_revenue_2025-12-31, v2 quarterly revenue not used: its quarters did not add up to the year
 - KLAC: debt_one_side_only
 - BLK: debt_one_side_only
@@ -504,7 +505,7 @@
 - CMG: no_debt_tagged
 - APD: current_ltd_untagged_0.9B
 - ORLY: debt_one_side_only
-- AZO: current_ltd_untagged_1.6B, debt_one_side_only
+- AZO: debt_one_side_only
 - CRH: stale_capex
 - MAR: stale_capex
 - ROP: stale_capex
@@ -521,7 +522,7 @@
 - ALL: stale_stock_comp, debt_one_side_only
 - SPG: debt_one_side_only
 - OKE: stale_stock_comp
-- MPC: stale_stock_comp, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- MPC: stale_stock_comp, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - AMP: no_debt_tagged
 - PCAR: no_debt_tagged, quarters_off_year_capex_2023-12-31, quarters_off_year_capex_2024-12-31, interest_but_no_debt
 - D: stale_stock_comp
@@ -554,7 +555,7 @@
 - DHI: current_ltd_untagged_2.2B
 - PRU: no_capex, stale_stock_comp
 - BKR: stale_shares_diluted
-- CRCL: no_debt_tagged, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, revenue_unverified_2025-12-31
+- CRCL: no_debt_tagged, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, revenue_unverified_2023-12-31
 - PCG: stale_stock_comp
 - ETR: stale_stock_comp
 - TRGP: quarters_off_year_revenue_2024-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only
@@ -605,7 +606,7 @@
 - IBKR: no_capex, debt_one_side_only
 - ES: stale_stock_comp
 - FE: stale_stock_comp
-- BAM: quarter_exceeds_year_capex_2024-12-31, quarters_off_year_capex_2024-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, revenue_unverified_2025-12-31, debt_one_side_only
+- BAM: quarter_exceeds_year_capex_2024-12-31, quarters_off_year_capex_2024-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, revenue_unverified_2023-12-31, debt_one_side_only
 - FOXA: debt_one_side_only
 - HONA: no_operating_cash_flow, no_capex, no_revenue
 - TOST: no_debt_tagged
@@ -640,7 +641,7 @@
 - DOW: stale_stock_comp, quarters_off_year_capex_2023-12-31
 - WY: debt_one_side_only
 - ZS: no_debt_tagged
-- ESS: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.4B, debt_one_side_only
+- ESS: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.4B, debt_one_side_only
 - PFG: stale_stock_comp
 - LULU: no_debt_tagged, debt_one_side_only
 - CLBK: no_operating_cash_flow, no_capex, debt_one_side_only, no_revenue
@@ -660,7 +661,7 @@
 - OKTA: no_debt_tagged
 - BAX: stale_capex, debt_one_side_only, debt_too_small_for_interest
 - MOH: debt_one_side_only
-- SNA: revenue_unverified_2026-01-03, revenue_unverified_2023-12-30, revenue_unverified_2024-12-28
+- SNA: revenue_unverified_2024-12-28, revenue_unverified_2026-01-03, revenue_unverified_2023-12-30
 - LOGI: no_debt_tagged
 - FFIV: no_debt_tagged
 - SFM: no_debt_tagged
@@ -692,29 +693,30 @@
 - EWBC: stale_capex, debt_one_side_only
 - QXO: current_ltd_untagged_0.0B, debt_one_side_only
 - WPC: stale_capex, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.6B, debt_one_side_only
-- CG: no_debt_tagged, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, interest_but_no_debt
+- CG: no_debt_tagged, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, interest_but_no_debt
 - MAS: stale_stock_comp
 - DUOL: no_debt_tagged
 - TLN: capex_below_segment_2025-12-31, capex_below_segment_2024-12-31, revenue_unverified_2025-12-31, revenue_unverified_2022-12-31, revenue_unverified_2024-12-31
 - RBRK: no_debt_tagged
+- TOL: current_ltd_untagged_0.8B
 - BWXT: debt_one_side_only
 - ALAB: no_debt_tagged
 - MBGL: no_operating_cash_flow, no_capex, debt_one_side_only, no_revenue
 - RGA: stale_capex, debt_one_side_only
-- SOLV: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
+- SOLV: revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, revenue_unverified_2023-12-31
 - JKHY: debt_one_side_only
-- REG: stale_shares_diluted, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.8B, debt_one_side_only
+- REG: stale_shares_diluted, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.8B, debt_one_side_only
 - TER: no_debt_tagged, debt_one_side_only
 - GLPI: quarter_exceeds_year_capex_2024-12-31, quarters_off_year_capex_2025-12-31, current_ltd_untagged_0.0B, debt_one_side_only, v2 quarterly capex not used: its quarters did not add up to the year
 - IOT: no_debt_tagged
 - TXRH: debt_one_side_only
-- OWL: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only
+- OWL: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only
 - ARE: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only
 - THC: revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - NLY: no_capex, stale_stock_comp, no_debt_tagged, no_revenue, interest_but_no_debt
 - JLL: stale_capex
-- ALLY: no_capex, stale_stock_comp, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_too_small_for_interest
-- DD: quarters_off_year_operating_cash_flow_2023-12-31, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- ALLY: no_capex, stale_stock_comp, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_too_small_for_interest
+- DD: quarters_off_year_operating_cash_flow_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - CPT: quarter_exceeds_year_capex_2023-12-31, quarters_off_year_capex_2023-12-31, quarter_exceeds_year_capex_2024-12-31, quarters_off_year_capex_2024-12-31, quarter_exceeds_year_capex_2025-12-31, quarters_off_year_capex_2025-12-31, v2 quarterly capex not used: its quarters did not add up to the year
 - RL: stale_capex
 - CBRS: no_operating_cash_flow, no_capex, no_revenue
@@ -728,16 +730,16 @@
 - AMH: debt_one_side_only
 - ASTS: quarters_off_year_revenue_2024-12-31, revenue_unverified_2024-12-31
 - NVT: quarters_off_year_revenue_2023-12-31
-- CNH: no_capex, stale_stock_comp, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- CNH: no_capex, stale_stock_comp, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - RNR: no_capex, stale_stock_comp, debt_one_side_only
 - UTHR: no_debt_tagged
 - INCY: stale_capex, no_debt_tagged
 - HLI: no_debt_tagged
 - AKAM: no_debt_tagged
 - ALGN: no_debt_tagged
-- DTM: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only
+- DTM: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only
 - TEM: no_debt_tagged, interest_but_no_debt
-- SF: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only, debt_too_small_for_interest
+- SF: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only, debt_too_small_for_interest
 - MAIR: no_operating_cash_flow, no_capex, no_revenue
 - NXT: no_debt_tagged
 - OHI: no_debt_tagged, revenue_unverified_2023-12-31, interest_but_no_debt
@@ -758,7 +760,7 @@
 - PEN: no_debt_tagged
 - WING: debt_one_side_only
 - ROKU: no_debt_tagged
-- CUBE: no_debt_tagged, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, interest_but_no_debt
+- CUBE: no_debt_tagged, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, interest_but_no_debt
 - FRBT: no_operating_cash_flow, no_capex, no_debt_tagged, no_revenue
 - RRC: stale_stock_comp, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only
 - EPAM: debt_one_side_only
@@ -778,7 +780,7 @@
 - GME: debt_one_side_only
 - U: no_debt_tagged
 - AFG: no_capex, stale_stock_comp, debt_one_side_only
-- OGE: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- OGE: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - PRI: stale_capex
 - ORI: no_capex, stale_stock_comp
 - EGP: current_ltd_untagged_0.2B
@@ -792,9 +794,9 @@
 - ENTG: debt_one_side_only
 - JMKE: no_operating_cash_flow, no_capex, no_revenue
 - PNFP: no_debt_tagged
-- REXR: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.6B, debt_one_side_only
+- REXR: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.6B, debt_one_side_only
 - WAL: no_capex
-- UEC: no_debt_tagged, capex_below_segment_2025-07-31, capex_below_segment_2024-07-31
+- UEC: no_debt_tagged, capex_below_segment_2024-07-31, capex_below_segment_2025-07-31
 - CHYM: no_debt_tagged
 - ONB: no_debt_tagged
 - APPF: no_debt_tagged
@@ -804,7 +806,7 @@
 - CFR: no_debt_tagged
 - FLR: debt_one_side_only
 - CVLT: no_debt_tagged
-- JEF: quarter_exceeds_year_capex_2023-11-30, revenue_unverified_2023-11-30, revenue_unverified_2024-11-30, revenue_unverified_2025-11-30
+- JEF: quarter_exceeds_year_capex_2023-11-30, revenue_unverified_2023-11-30, revenue_unverified_2025-11-30, revenue_unverified_2024-11-30
 - AXS: no_capex
 - LOAR: no_capex
 - NNN: no_capex, stale_stock_comp, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
@@ -859,7 +861,7 @@
 - ACHR: short_history
 - COKE: stale_stock_comp, stale_shares_diluted
 - PB: no_debt_tagged
-- STWD: stale_stock_comp, capex_below_segment_2023-12-31, capex_below_segment_2024-12-31, capex_below_segment_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- STWD: stale_stock_comp, capex_below_segment_2025-12-31, capex_below_segment_2024-12-31, capex_below_segment_2023-12-31, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
 - AM: debt_one_side_only
 - FOUR: stale_shares_diluted
 - GTLB: no_debt_tagged
@@ -867,7 +869,7 @@
 - KEX: debt_one_side_only
 - R: stale_stock_comp, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
 - LYFT: no_capex
-- EPRT: stale_capex, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only
+- EPRT: stale_capex, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only
 - IDA: stale_stock_comp
 - GPK: stale_capex
 - GH: debt_one_side_only
@@ -876,13 +878,13 @@
 - FBIN: debt_one_side_only
 - CORT: no_debt_tagged
 - KBR: stale_stock_comp
-- CTRE: stale_capex, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only
+- CTRE: stale_capex, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only
 - TTAN: no_debt_tagged
 - CSQR: no_operating_cash_flow, no_capex, current_ltd_untagged_0.0B, debt_one_side_only, no_revenue
 - RGEN: debt_one_side_only
 - ZWS: stale_capex
 - RITM: no_capex, stale_stock_comp, revenue_unverified_2024-12-31, current_ltd_untagged_10.6B, debt_one_side_only
-- AHR: no_debt_tagged, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, interest_but_no_debt, v2 quarterly capex not used: its quarters did not add up to the year
+- AHR: no_debt_tagged, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, interest_but_no_debt, v2 quarterly capex not used: its quarters did not add up to the year
 - BTGO: no_operating_cash_flow, no_capex, debt_one_side_only, no_revenue
 - DAR: stale_capex
 - ENSG: stale_capex
@@ -898,13 +900,13 @@
 - MARA: revenue_unverified_2025-12-31
 - TRNO: current_ltd_untagged_0.1B
 - JOBY: debt_one_side_only
-- H: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- H: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - CDE: debt_one_side_only, debt_too_small_for_interest
 - AN: debt_one_side_only, debt_too_small_for_interest
 - MDGL: quarter_exceeds_year_capex_2025-12-31, current_ltd_untagged_0.0B, debt_one_side_only
 - VRNS: no_debt_tagged
 - CHRD: debt_one_side_only
-- HR: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only
+- HR: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only
 - VGNT: no_operating_cash_flow, no_capex, no_revenue
 - NJR: stale_capex
 - UFPI: stale_stock_comp
@@ -923,7 +925,7 @@
 - QVCG: quarters_off_year_revenue_2025-12-31, debt_too_small_for_interest, v2 quarterly revenue not used: its quarters did not add up to the year
 - JAN: no_operating_cash_flow, no_capex, no_debt_tagged, no_revenue
 - FCFS: stale_capex, debt_one_side_only
-- UDR: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.3B, debt_one_side_only
+- UDR: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.3B, debt_one_side_only
 - RMBS: no_debt_tagged
 - SPSC: no_debt_tagged
 - LOPE: no_debt_tagged
@@ -962,7 +964,7 @@
 - BILL: quarters_off_year_revenue_2026-06-30, debt_one_side_only, v2 quarterly revenue not used: its quarters did not add up to the year
 - KVYO: no_debt_tagged
 - LSTR: no_debt_tagged, debt_one_side_only
-- PIPR: stale_capex, quarters_off_year_revenue_2023-12-31, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, debt_one_side_only
+- PIPR: stale_capex, quarters_off_year_revenue_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, debt_one_side_only
 - SITM: no_debt_tagged
 - MMED: no_debt_tagged
 - MTH: stale_revenue
@@ -983,14 +985,14 @@
 - POR: stale_stock_comp
 - SR: quarters_off_year_revenue_2025-09-30, quarters_off_year_revenue_2026-09-30
 - VEEE: debt_one_side_only
-- SBRA: no_capex, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.2B, debt_one_side_only
-- PECO: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only
+- SBRA: no_capex, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.2B, debt_one_side_only
+- PECO: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only
 - FROG: no_debt_tagged
 - AUB: no_capex, stale_stock_comp
 - IESC: no_debt_tagged, debt_one_side_only
 - ST: debt_one_side_only
 - ACA: quarters_off_year_revenue_2025-12-31, v2 quarterly revenue not used: its quarters did not add up to the year
-- HRI: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- HRI: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - ADT: stale_shares_diluted
 - AROC: debt_one_side_only
 - CORZ: debt_one_side_only
@@ -1006,7 +1008,7 @@
 - TENB: no_debt_tagged
 - CRSP: debt_one_side_only
 - MGY: debt_one_side_only
-- KRC: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- KRC: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - RHI: stale_stock_comp, no_debt_tagged
 - PLMR: debt_one_side_only
 - CSW: stale_stock_comp
@@ -1029,7 +1031,7 @@
 - ZLAB: debt_one_side_only
 - MRP: no_capex, short_history
 - SHAZ: quarters_off_year_operating_cash_flow_2025-12-31
-- BGC: stale_stock_comp, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- BGC: stale_stock_comp, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - QLYS: no_debt_tagged
 - ADIG: no_operating_cash_flow, no_capex, no_revenue
 - BCO: stale_operating_cash_flow
@@ -1040,7 +1042,7 @@
 - FRVO: no_operating_cash_flow, no_capex, no_revenue
 - BWIN: debt_one_side_only
 - COLB: stale_capex, no_debt_tagged
-- HGV: quarters_off_year_revenue_2023-12-31, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only
+- HGV: quarters_off_year_revenue_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only
 - CNO: no_capex
 - GLXY: quarters_off_year_revenue_2024-12-31
 - SOUN: no_debt_tagged
@@ -1064,7 +1066,7 @@
 - UNF: no_debt_tagged
 - KLIC: no_debt_tagged
 - AZZ: debt_one_side_only
-- M: revenue_unverified_2026-01-31, revenue_unverified_2024-02-03, revenue_unverified_2025-02-01
+- M: revenue_unverified_2026-01-31, revenue_unverified_2025-02-01, revenue_unverified_2024-02-03
 - TNL: current_ltd_untagged_0.6B, debt_one_side_only
 - HIW: no_debt_tagged, interest_but_no_debt
 - FHI: quarter_exceeds_year_capex_2024-12-31, debt_one_side_only
@@ -1115,11 +1117,11 @@
 - NARA: no_operating_cash_flow, no_capex, debt_one_side_only, no_revenue
 - WSBC: stale_capex, stale_stock_comp, debt_one_side_only
 - ALH: no_debt_tagged, interest_but_no_debt
-- AWR: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only
+- AWR: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only
 - TWST: no_debt_tagged
 - CAKE: debt_one_side_only
 - MHO: no_debt_tagged
-- NHI: stale_capex, quarters_off_year_capex_2023-12-31, quarters_off_year_capex_2024-12-31, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, v2 quarterly capex not used: its quarters did not add up to the year
+- NHI: stale_capex, quarters_off_year_capex_2023-12-31, quarters_off_year_capex_2024-12-31, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, v2 quarterly capex not used: its quarters did not add up to the year
 - PTGX: no_debt_tagged
 - DJT: no_debt_tagged, current_ltd_untagged_0.0B, debt_one_side_only
 - EBC: no_debt_tagged
@@ -1133,7 +1135,7 @@
 - PAR: quarters_off_year_revenue_2023-12-31
 - AVBC: no_debt_tagged
 - PBAM: no_operating_cash_flow, no_capex, debt_one_side_only, no_revenue
-- FCPT: stale_capex, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.1B, debt_one_side_only
+- FCPT: stale_capex, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.1B, debt_one_side_only
 - PPLI: quarters_off_year_revenue_2025-12-31
 - NMIH: no_debt_tagged
 - BFH: stale_capex, no_debt_tagged
@@ -1149,7 +1151,7 @@
 - BANF: debt_one_side_only
 - PRK: debt_one_side_only
 - FIBK: no_capex, no_debt_tagged
-- CDP: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.1B, debt_one_side_only
+- CDP: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.1B, debt_one_side_only
 - MPT: stale_capex, current_ltd_untagged_0.9B, debt_one_side_only, v2 quarterly capex not used: its quarters did not add up to the year
 - SRRK: debt_one_side_only
 - WAFD: no_debt_tagged
@@ -1162,7 +1164,7 @@
 - QUBT: no_debt_tagged
 - XPRO: no_operating_cash_flow, no_capex, debt_one_side_only, no_revenue
 - TBBK: debt_one_side_only
-- VAL: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only, debt_too_small_for_interest
+- VAL: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only, debt_too_small_for_interest
 - BOKF: no_debt_tagged
 - TGTX: debt_one_side_only
 - VC: stale_capex
@@ -1183,7 +1185,7 @@
 - ALKT: no_debt_tagged
 - AMKR: stale_stock_comp
 - IPAR: capex_below_segment_2023-12-31, capex_below_segment_2025-12-31, capex_below_segment_2024-12-31
-- LXP: stale_stock_comp, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only
+- LXP: stale_stock_comp, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only
 - MUR: capex_below_segment_2025-12-31, capex_below_segment_2023-12-31, capex_below_segment_2024-12-31
 - SFNC: quarter_exceeds_year_revenue_2025-12-31, current_ltd_untagged_0.0B, debt_one_side_only
 - UI: no_debt_tagged, debt_one_side_only
@@ -1207,7 +1209,7 @@
 - HHH: no_debt_tagged, interest_but_no_debt
 - CURB: debt_one_side_only
 - BANR: no_debt_tagged, no_revenue, interest_but_no_debt
-- VAC: capex_below_segment_2023-12-31, capex_below_segment_2025-12-31, capex_below_segment_2024-12-31, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.6B
+- VAC: capex_below_segment_2025-12-31, capex_below_segment_2023-12-31, capex_below_segment_2024-12-31, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, current_ltd_untagged_0.6B
 - ACLS: no_debt_tagged
 - WRBY: no_debt_tagged
 - SKWD: stale_stock_comp
@@ -1269,9 +1271,9 @@
 - EROK: no_operating_cash_flow, no_capex, debt_one_side_only, no_revenue
 - UFPT: stale_capex
 - JOE: capex_below_segment_2023-12-31, capex_below_segment_2025-12-31, capex_below_segment_2024-12-31, current_ltd_untagged_0.1B, debt_one_side_only
-- HTO: no_capex, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- HTO: no_capex, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - IPGP: no_debt_tagged
-- NMRK: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only
+- NMRK: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only
 - IDYA: no_debt_tagged
 - RUN: stale_capex, debt_one_side_only
 - NTCT: no_debt_tagged
@@ -1285,6 +1287,7 @@
 - WOR: debt_one_side_only
 - PRVA: stale_capex, no_debt_tagged
 - HUT: no_capex, no_debt_tagged
+- NACB: no_operating_cash_flow, no_capex, no_debt_tagged, no_revenue
 - CARG: no_debt_tagged, debt_one_side_only
 - NVRI: no_operating_cash_flow, no_capex, no_revenue
 - ARCB: capex_below_segment_2025-12-31
@@ -1317,7 +1320,7 @@
 - SHO: debt_one_side_only
 - DNOW: debt_one_side_only
 - ROOT: current_ltd_untagged_0.0B, debt_one_side_only
-- CWT: no_capex, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- CWT: no_capex, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - GEMI: no_debt_tagged
 - ATRC: debt_one_side_only
 - SLDE: debt_one_side_only
@@ -1356,12 +1359,12 @@
 - NBHC: stale_capex, debt_one_side_only
 - GABC: no_debt_tagged
 - TCBK: no_debt_tagged
-- UMH: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- UMH: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - SG: no_debt_tagged
 - PD: no_debt_tagged
 - NAVN: debt_one_side_only, debt_too_small_for_interest
 - SMPL: debt_one_side_only
-- NTST: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only
+- NTST: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only
 - IRON: debt_one_side_only, no_revenue
 - CERT: quarters_off_year_revenue_2025-12-31, v2 quarterly revenue not used: its quarters did not add up to the year
 - HMH: no_operating_cash_flow, no_capex, no_revenue
@@ -1432,7 +1435,7 @@
 - SRCE: debt_one_side_only
 - WABC: stale_stock_comp, debt_one_side_only
 - NVTS: no_debt_tagged
-- RAMP: no_debt_tagged, capex_below_segment_2024-03-31, capex_below_segment_2025-03-31
+- RAMP: no_debt_tagged, capex_below_segment_2025-03-31, capex_below_segment_2024-03-31
 - FIVN: no_debt_tagged
 - SAFT: debt_one_side_only
 - JJSF: no_debt_tagged, debt_one_side_only
@@ -1462,7 +1465,7 @@
 - JANX: no_debt_tagged
 - SPRY: quarter_exceeds_year_capex_2023-12-31, debt_one_side_only
 - LPG: stale_capex
-- WGO: debt_one_side_only
+- WGO: current_ltd_untagged_0.1B, debt_one_side_only
 - RLJ: debt_one_side_only
 - KLRA: no_operating_cash_flow, no_capex, no_debt_tagged, no_revenue
 - ATRO: debt_one_side_only
@@ -1509,7 +1512,7 @@
 - LASR: no_debt_tagged
 - DYN: stale_shares_diluted, debt_one_side_only, no_revenue
 - CGBD: no_capex, debt_one_side_only, no_revenue
-- DEA: no_capex, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, debt_one_side_only
+- DEA: no_capex, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, debt_one_side_only
 - SONO: no_debt_tagged
 - VRDN: stale_shares_diluted, debt_one_side_only
 - OIG: no_operating_cash_flow, no_capex, debt_one_side_only, no_revenue
@@ -1534,7 +1537,7 @@
 - HCSG: no_debt_tagged
 - RDW: capex_below_segment_2025-12-31, capex_below_segment_2024-12-31
 - PSEC: no_capex, current_ltd_untagged_0.1B, debt_one_side_only, no_revenue
-- WINA: revenue_unverified_2023-12-30, revenue_unverified_2024-12-28, revenue_unverified_2025-12-27, debt_one_side_only
+- WINA: revenue_unverified_2024-12-28, revenue_unverified_2025-12-27, revenue_unverified_2023-12-30, debt_one_side_only
 - STAA: no_debt_tagged
 - CFFN: no_debt_tagged
 - PRAX: stale_revenue, no_debt_tagged
@@ -1547,11 +1550,11 @@
 - ORIC: no_debt_tagged, no_revenue
 - ALGT: stale_stock_comp
 - GERN: stale_revenue, stale_capex, current_ltd_untagged_0.0B, debt_one_side_only
-- FBRT: no_capex, quarters_off_year_revenue_2024-12-31, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- FBRT: no_capex, quarters_off_year_revenue_2024-12-31, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - HOS: quarters_off_year_revenue_2025-12-31, v2 quarterly revenue not used: its quarters did not add up to the year
 - UVSP: debt_one_side_only
 - WVE: no_debt_tagged
-- SDRL: no_capex, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, revenue_unverified_2025-12-31, debt_one_side_only
+- SDRL: no_capex, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, revenue_unverified_2023-12-31, debt_one_side_only
 - LQDA: no_debt_tagged
 - SBSI: debt_one_side_only
 - ELVN: no_debt_tagged, no_revenue
@@ -1601,7 +1604,7 @@
 - AMTB: no_debt_tagged
 - UVE: stale_stock_comp, debt_one_side_only
 - RMIX: no_operating_cash_flow, no_capex, no_revenue
-- SCHL: current_ltd_untagged_0.0B
+- SCHL: current_ltd_untagged_0.0B, debt_one_side_only
 - EIKN: no_operating_cash_flow, no_capex, no_debt_tagged, no_revenue
 - ADTN: no_debt_tagged
 - SEB: debt_one_side_only
@@ -1628,7 +1631,7 @@
 - RBCAA: no_debt_tagged
 - MTUS: no_debt_tagged
 - BXC: debt_one_side_only
-- XRX: stale_shares_diluted, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- XRX: stale_shares_diluted, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - TRST: debt_one_side_only
 - TBLA: debt_one_side_only
 - MPB: stale_stock_comp, debt_one_side_only
@@ -1666,7 +1669,7 @@
 - DFH: debt_one_side_only
 - FSBC: no_debt_tagged
 - MPLT: no_debt_tagged, no_revenue
-- FOR: revenue_unverified_2026-09-30, revenue_unverified_2024-09-30, revenue_unverified_2025-09-30, debt_one_side_only
+- FOR: revenue_unverified_2025-09-30, revenue_unverified_2024-09-30, revenue_unverified_2026-09-30, debt_one_side_only
 - SECZ: no_operating_cash_flow, no_capex, no_debt_tagged, debt_one_side_only, no_revenue
 - MSBI: debt_one_side_only
 - PGC: stale_stock_comp, debt_one_side_only
@@ -1700,7 +1703,7 @@
 - XZO: no_debt_tagged
 - FSUN: no_debt_tagged
 - QMLS: no_operating_cash_flow, no_capex, debt_one_side_only, no_revenue
-- SVC: revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31
+- SVC: revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31
 - NBR: debt_one_side_only
 - STGW: debt_one_side_only
 - TITN: stale_capex
@@ -1735,7 +1738,7 @@
 - CWBC: no_debt_tagged
 - IAM: no_operating_cash_flow, no_capex, no_debt_tagged, no_revenue
 - GBFH: debt_one_side_only
-- ARES: stale_capex, no_debt_tagged, revenue_unverified_2023-12-31, revenue_unverified_2025-12-31, revenue_unverified_2024-12-31, interest_but_no_debt
+- ARES: stale_capex, no_debt_tagged, revenue_unverified_2025-12-31, revenue_unverified_2023-12-31, revenue_unverified_2024-12-31, interest_but_no_debt
 - ARDT: no_capex
 - SIND: no_operating_cash_flow, no_capex, no_debt_tagged, no_revenue
 - GUAC: no_operating_cash_flow, no_capex, debt_one_side_only, no_revenue
@@ -1787,7 +1790,7 @@
 - AACI: no_capex, no_debt_tagged, debt_one_side_only, no_revenue
 - CAES: no_operating_cash_flow, no_capex, no_debt_tagged, no_revenue
 - EVOX: no_operating_cash_flow, no_capex, stale_shares_diluted, no_debt_tagged, no_revenue
-- NGVC: revenue_unverified_2026-09-30, revenue_unverified_2024-09-30, revenue_unverified_2025-09-30
+- NGVC: revenue_unverified_2025-09-30, revenue_unverified_2024-09-30, revenue_unverified_2026-09-30
 - RYAM: stale_capex
 - FDGX: no_capex, stale_stock_comp, no_debt_tagged, no_revenue
 - RNGT: no_capex, no_debt_tagged, no_revenue
@@ -2065,4 +2068,4 @@
 | RPAY | 399.71B | 0.41B | 3.1M | 0.75B | 89.7M |
 | WMT | 391.70B | 737.45B | 30.64B | 57.46B | 7.92B |
 | HD | 371.80B | 171.22B | 3.74B | 52.48B | 1.00B |
-| MU | 368.10B | 133.19B | 30.71B | 5.18B | 1.13B |
+| MU | 368.10B | 183.16B | 38.53B | 4.74B | 1.13B |
