@@ -1,9 +1,9 @@
-# v2 vs data/companies (2026-12-21)
+# v2 vs data/companies (2026-12-22)
 
 For every universe company, the fields where pipeline v2 and the old build differ by more than 5% (or one side is missing): revenue and capex of the latest fiscal year both have, total debt at the latest balance date both have, and shares (old: latest quarterly shares_outstanding; v2: the latest cover's classes added up, before class weights and ADS ratios). The parallel week is judged on this file: each row is either a v2 fix (say which in the review) or a v2 bug.
 
-- companies: 2503; with a difference: 1324
-- by field: capex 103, file 316, revenue 184, shares 658, total_debt 280
+- companies: 2502; with a difference: 1324
+- by field: capex 103, file 315, revenue 184, shares 658, total_debt 281
 
 | ticker | field | period | old | v2 | diff % |
 |---|---|---|---|---|---|
@@ -194,6 +194,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | DTE | revenue | 2025-12-31 | 61.0M | 15.81B | 25824.6 |
 | DTE | capex | 2025-12-31 | - | 4.34B | - |
 | EL | shares | 2026-10-26 | - | 0.36B | - |
+| A | total_debt | 2026-10-31 | 3.05B | 3.65B | 19.8 |
 | FANG | capex | 2025-12-31 | - | 5.94B | - |
 | GIS | total_debt | 2026-11-29 | 12.21B | 13.07B | 7.1 |
 | GIS | shares | 2026-12-10 | - | 0.53B | - |
@@ -1278,7 +1279,6 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | FUBO | total_debt | 2025-09-30 | 0.34B | 7.6M | -97.8 |
 | FUBO | shares | 2026-10-31 | 0.34B | 0.11B | -68.1 |
 | PKOH | shares | 2026-10-30 | 13.1M | 14.5M | 10.7 |
-| IPFX | file | - | - | - | - |
 | CCII | shares | 2026-11-10 | - | 34.7M | - |
 | SWRD | file | - | - | - | - |
 | HCMA | file | - | - | - | - |
