@@ -1,4 +1,4 @@
-# v2 vs data/companies (2026-12-22)
+# v2 vs data/companies (2026-12-23)
 
 For every universe company, the fields where pipeline v2 and the old build differ by more than 5% (or one side is missing): revenue and capex of the latest fiscal year both have, total debt at the latest balance date both have, and shares (old: latest quarterly shares_outstanding; v2: the latest cover's classes added up, before class weights and ADS ratios). The parallel week is judged on this file: each row is either a v2 fix (say which in the review) or a v2 bug.
 
@@ -1150,6 +1150,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | BRVE | file | - | - | - | - |
 | PUMP | shares | 2026-10-23 | 0.10B | 0.12B | 17.8 |
 | GCT | shares | 2026-10-31 | 9.3M | 71.2M | 663.9 |
+| HOV | shares | 2026-12-14 | - | 6.0M | - |
 | FISI | revenue | 2025-12-31 | 0.33B | 0.24B | -26.4 |
 | FISI | total_debt | 2026-09-30 | 0.17B | 0.25B | 47.2 |
 | FISI | shares | 2026-11-02 | - | 19.6M | - |
@@ -1176,7 +1177,6 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | CCNE | revenue | 2025-12-31 | 0.39B | 0.28B | -28.1 |
 | CCNE | shares | 2026-11-04 | 21.2M | 29.6M | 39.5 |
 | PFIS | revenue | 2025-12-31 | 0.26B | 0.19B | -27.7 |
-| HOV | shares | 2026-08-25 | - | 6.0M | - |
 | KRNY | revenue | 2026-06-30 | 0.32B | 0.18B | -45.1 |
 | COAG | file | - | - | - | - |
 | SPFI | revenue | 2025-12-31 | 0.25B | 0.21B | -15.9 |
@@ -1314,7 +1314,6 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | ITHA | file | - | - | - | - |
 | SAAQ | file | - | - | - | - |
 | LEGO | shares | 2026-11-13 | 8.3M | 31.3M | 278.2 |
-| NTH | file | - | - | - | - |
 | MTAL | file | - | - | - | - |
 | CAQ | file | - | - | - | - |
 | AACO | file | - | - | - | - |
@@ -1515,6 +1514,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | VATE | capex | 2025-12-31 | 0.5M | 26.1M | 5120.0 |
 | AENT | shares | 2026-11-10 | 51.0M | 0.11B | 117.7 |
 | ADBT | file | - | - | - | - |
+| NTH | file | - | - | - | - |
 | AMSS | file | - | - | - | - |
 | CAST | total_debt | - / 2026-03-31 | - | 0.1M | - |
 | CAST | shares | 2026-11-13 | - | 50.8M | - |
