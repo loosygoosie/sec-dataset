@@ -1,9 +1,9 @@
-# v2 vs data/companies (2026-12-23)
+# v2 vs data/companies (2026-12-24)
 
 For every universe company, the fields where pipeline v2 and the old build differ by more than 5% (or one side is missing): revenue and capex of the latest fiscal year both have, total debt at the latest balance date both have, and shares (old: latest quarterly shares_outstanding; v2: the latest cover's classes added up, before class weights and ADS ratios). The parallel week is judged on this file: each row is either a v2 fix (say which in the review) or a v2 bug.
 
-- companies: 2502; with a difference: 1324
-- by field: capex 103, file 315, revenue 184, shares 658, total_debt 281
+- companies: 2501; with a difference: 1323
+- by field: capex 103, file 315, revenue 184, shares 657, total_debt 281
 
 | ticker | field | period | old | v2 | diff % |
 |---|---|---|---|---|---|
@@ -165,7 +165,6 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | ED | total_debt | 2026-09-30 | 0.39B | 0.64B | 63.8 |
 | HIG | shares | 2026-10-23 | - | 0.27B | - |
 | NET | shares | 2026-10-22 | - | 0.36B | - |
-| SYY | shares | 2026-10-16 | - | 0.49B | - |
 | EQT | shares | 2026-10-20 | - | 0.63B | - |
 | COHR | shares | 2026-11-02 | - | 0.20B | - |
 | VMC | total_debt | 2026-09-30 | 4.44B | 4.68B | 5.4 |
@@ -716,7 +715,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | NOG | capex | 2025-12-31 | 0.8M | 1.25B | 164814.8 |
 | BRZE | shares | 2026-12-01 | - | 0.11B | - |
 | FPS | shares | 2026-11-05 | - | 0.30B | - |
-| GSHD | shares | 2026-07-20 | - | 35.5M | - |
+| GSHD | shares | 2026-12-18 | - | 35.5M | - |
 | INDB | revenue | 2025-12-31 | 1.02B | 0.86B | -16.1 |
 | INDB | total_debt | 2025-12-31 | 0.83B | 0.36B | -56.5 |
 | BKU | revenue | 2025-12-31 | 1.79B | 1.09B | -39.0 |
@@ -912,7 +911,6 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | MLTX | shares | 2026-11-01 | - | 85.1M | - |
 | EFC | revenue | 2025-12-31 | 0.15B | 0.34B | 129.7 |
 | EFC | total_debt | 2022-12-31 | 11.62B | 0 | -100.0 |
-| AIAI | file | - | - | - | - |
 | HOPE | revenue | 2025-12-31 | 0.94B | 0.50B | -47.0 |
 | TPB | shares | 2026-11-02 | - | 19.9M | - |
 | TVTX | total_debt | - / 2018-09-30 | - | 22.6M | - |
@@ -1236,6 +1234,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | BCCQ | file | - | - | - | - |
 | BWB | revenue | 2025-12-31 | 0.28B | 0.14B | -49.1 |
 | BWB | total_debt | 2025-06-30 / - | 13.8M | - | - |
+| AIAI | file | - | - | - | - |
 | OBX | file | - | - | - | - |
 | OPEN | total_debt | 2020-12-31 | 0.35B | 0.14B | -60.9 |
 | CWBC | revenue | 2025-12-31 | 0.19B | 0.15B | -21.0 |
