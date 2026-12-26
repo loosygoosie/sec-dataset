@@ -1,6 +1,6 @@
-# SEC events build — 2026-12-25T10:07:38Z
+# SEC events build — 2026-12-26T09:39:54Z
 
-- filers refreshed this run: 871 (changed: 97)
+- filers refreshed this run: 647 (changed: 37)
 - filings in the last 90 days: 21847
 
 ## 8-K items in the window
