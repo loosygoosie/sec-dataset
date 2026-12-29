@@ -1,8 +1,8 @@
-# v2 vs data/companies (2026-12-28)
+# v2 vs data/companies (2026-12-29)
 
 For every universe company, the fields where pipeline v2 and the old build differ by more than 5% (or one side is missing): revenue and capex of the latest fiscal year both have, total debt at the latest balance date both have, and shares (old: latest quarterly shares_outstanding; v2: the latest cover's classes added up, before class weights and ADS ratios). The parallel week is judged on this file: each row is either a v2 fix (say which in the review) or a v2 bug.
 
-- companies: 2501; with a difference: 1323
+- companies: 2500; with a difference: 1323
 - by field: capex 103, file 315, revenue 184, shares 657, total_debt 281
 
 | ticker | field | period | old | v2 | diff % |
@@ -1227,7 +1227,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | NWAX | file | - | - | - | - |
 | MESH | file | - | - | - | - |
 | KBON | file | - | - | - | - |
-| KRAQ | file | - | - | - | - |
+| NTAQ | file | - | - | - | - |
 | XTND | file | - | - | - | - |
 | IEAG | file | - | - | - | - |
 | AVAH | capex | 2026-01-03 | - | 7.4M | - |
@@ -1380,6 +1380,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | SUMA | file | - | - | - | - |
 | LTGR | file | - | - | - | - |
 | AACP | file | - | - | - | - |
+| SSAC | file | - | - | - | - |
 | TVIV | file | - | - | - | - |
 | MRCO | file | - | - | - | - |
 | ATLQ | file | - | - | - | - |
@@ -1544,6 +1545,5 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | ACCV | file | - | - | - | - |
 | PBT | file | - | - | - | - |
 | JBS | file | - | - | - | - |
-| SSAC | file | - | - | - | - |
 | FTW | file | - | - | - | - |
 | NANO | file | - | - | - | - |
