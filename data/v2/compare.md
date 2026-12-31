@@ -1,4 +1,4 @@
-# v2 vs data/companies (2026-12-30)
+# v2 vs data/companies (2026-12-31)
 
 For every universe company, the fields where pipeline v2 and the old build differ by more than 5% (or one side is missing): revenue and capex of the latest fiscal year both have, total debt at the latest balance date both have, and shares (old: latest quarterly shares_outstanding; v2: the latest cover's classes added up, before class weights and ADS ratios). The parallel week is judged on this file: each row is either a v2 fix (say which in the review) or a v2 bug.
 
@@ -81,7 +81,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | MDLZ | total_debt | 2026-09-30 | 20.00B | 21.74B | 8.7 |
 | MDLZ | shares | 2026-10-26 | - | 1.27B | - |
 | EAI | file | - | - | - | - |
-| NKE | shares | 2026-09-28 | - | 1.49B | - |
+| NKE | shares | 2026-12-22 | - | 1.49B | - |
 | JCI | total_debt | 2026-09-30 | 8.63B | 9.28B | 7.5 |
 | RCL | shares | 2026-10-23 | - | 0.27B | - |
 | RSG | revenue | 2025-12-31 | 19.03B | 16.59B | -12.8 |
@@ -1231,7 +1231,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | XTND | file | - | - | - | - |
 | IEAG | file | - | - | - | - |
 | AVAH | capex | 2026-01-03 | - | 7.4M | - |
-| BCCQ | file | - | - | - | - |
+| IPXX | file | - | - | - | - |
 | BWB | revenue | 2025-12-31 | 0.28B | 0.14B | -49.1 |
 | BWB | total_debt | 2025-06-30 / - | 13.8M | - | - |
 | AIAI | file | - | - | - | - |
