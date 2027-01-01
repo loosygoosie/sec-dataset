@@ -1,9 +1,9 @@
-# v2 vs data/companies (2026-12-31)
+# v2 vs data/companies (2027-01-01)
 
 For every universe company, the fields where pipeline v2 and the old build differ by more than 5% (or one side is missing): revenue and capex of the latest fiscal year both have, total debt at the latest balance date both have, and shares (old: latest quarterly shares_outstanding; v2: the latest cover's classes added up, before class weights and ADS ratios). The parallel week is judged on this file: each row is either a v2 fix (say which in the review) or a v2 bug.
 
-- companies: 2500; with a difference: 1323
-- by field: capex 103, file 315, revenue 184, shares 657, total_debt 281
+- companies: 2497; with a difference: 1322
+- by field: capex 103, file 315, revenue 184, shares 657, total_debt 280
 
 | ticker | field | period | old | v2 | diff % |
 |---|---|---|---|---|---|
@@ -1319,7 +1319,6 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | TMTS | file | - | - | - | - |
 | SVIV | file | - | - | - | - |
 | IRHO | shares | 2026-10-09 | 6.3M | 29.3M | 363.9 |
-| ELRY | file | - | - | - | - |
 | KPET | file | - | - | - | - |
 | ILLU | file | - | - | - | - |
 | GSRV | file | - | - | - | - |
@@ -1393,7 +1392,6 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | ALTG | total_debt | 2026-09-30 | 0.71B | 0.50B | -29.9 |
 | DGAC | file | - | - | - | - |
 | IDAC | file | - | - | - | - |
-| CRMT | total_debt | 2026-07-31 | 0.27B | 0.62B | 134.4 |
 | BEBE | file | - | - | - | - |
 | ETSS | file | - | - | - | - |
 | LEDR | file | - | - | - | - |
@@ -1478,7 +1476,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | DBI | shares | 2026-12-01 | - | 51.2M | - |
 | BRKH | file | - | - | - | - |
 | CHPG | shares | 2026-11-13 | - | 10.0M | - |
-| RACC | file | - | - | - | - |
+| OAKH | file | - | - | - | - |
 | SCAT | file | - | - | - | - |
 | AMAN | file | - | - | - | - |
 | RACD | file | - | - | - | - |
@@ -1488,6 +1486,7 @@ For every universe company, the fields where pipeline v2 and the old build diffe
 | JTTT | file | - | - | - | - |
 | GFUZ | file | - | - | - | - |
 | BALY | total_debt | 2026-09-30 | 5.24B | 4.46B | -14.8 |
+| ELRY | file | - | - | - | - |
 | GLND | file | - | - | - | - |
 | BBTX | file | - | - | - | - |
 | GVAI | revenue | 2025-12-31 | 0.4M | - | - |
